@@ -33,7 +33,28 @@ function delta(r){
  const key=new Date(Date.parse(DATA.date)-Number($('sort').value)*86400000).toISOString().slice(0,10)
  return r.h?.[key]!=null&&r.h[DATA.date]!=null?r.h[DATA.date]-r.h[key]:null
 }
+const paths={
+ '全部':['从处理器到加速器','ibex','理解流水线','gemmini','研究矩阵运算','AutoChip','探索自动生成 RTL'],
+ 'CPU':['RISC-V 内核','ibex','读懂小型内核','cva6','研究应用级架构','XiangShan','深入乱序执行'],
+ 'NPU':['神经网络加速','gemmini','研究脉动阵列','finn','部署量化网络','hls4ml','将模型转换为 FPGA 设计'],
+ 'AI for Chip':['AI 辅助设计','AutoChip','生成与修正 Verilog','verilog-eval','评估功能正确性','DREAMPlace','研究布局优化'],
+ 'EDA':['数字设计流程','verilator','仿真验证','yosys','逻辑综合','OpenROAD','布局布线']
+}
+function guide(){
+ const [name,...items]=paths[tab]||[]
+ $('guide').replaceChildren()
+ if(mode!==0)return
+ $('guide').append(name+'　')
+ for(let i=0;i<items.length;i+=2){
+ const r=DATA.rows.find(r=>r.n.split('/')[1].toLowerCase()===items[i].toLowerCase())
+ if(!r)continue
+ const btn=document.createElement('button')
+ btn.textContent=items[i];btn.onclick=()=>show(null,r)
+ $('guide').append(btn,' '+items[i+1]+'　')
+ }
+}
 function render(){
+ guide()
  $('nav').innerHTML=pages.map((p,i)=>'<button class="'+(mode===i?'active':'')+'" onclick="switchPage('+i+')">'+icons[i]+'　'+p+'</button>').join('')
  $('crumb').textContent='雷达 / '+pages[mode]
  $('title').textContent=pages[mode]
@@ -49,8 +70,8 @@ function render(){
  $('note').textContent=mode===2&&!stars?error||'正在连接 GitHub…':inc?'按 UTC 日期对比快照，缺少任一天的数据时显示 —。':mode===2?'实时 Star 总数 · 趋势仅覆盖本站已跟踪的项目。':''
  $('list').innerHTML=rows.map((r,i)=>'<div class="row"><div class="info"><button onclick="show('+i+')">'+esc(r.n)+'</button><em>'+esc(r.g)+'</em><div>'+esc(r.d||'暂无简介')+'</div></div><time>'+esc(r.l)+'</time><div class="metric">'+(mode===5?esc(r.v[0].slice(0,16)):inc?delta(r)==null?'—':(delta(r)>0?'+':'')+delta(r):'★ '+r.s.toLocaleString())+'<time>'+(mode===5?r.v[1]:r.p)+'</time></div></div>').join('')||'<div class="row">'+(mode===2&&!stars?'可在 GitHub 查看公开收藏':'没有匹配的项目')+'</div>'
 }
-function show(i){
- const r=rows[i],points=Object.entries(r.h||{}).sort(),values=points.map(p=>p[1]),min=Math.min(...values),max=Math.max(...values)
+function show(i,r=rows[i]){
+ const points=Object.entries(r.h||{}).sort(),values=points.map(p=>p[1]),min=Math.min(...values),max=Math.max(...values)
  const url='https://github.com/'+encodeURI(r.n)
  $('detail').querySelector('article').innerHTML='<h2>'+esc(r.n)+'</h2><p>'+esc(r.d)+'</p>★ '+r.s.toLocaleString()+' · '+esc(r.l)+' · 推送于 '+r.p+'<h3>Star 趋势</h3>'+(points.length>1?'<svg viewBox="0 0 400 100"><polyline fill="none" stroke="#087563" stroke-width="3" points="'+values.map((v,j)=>(5+j*390/(values.length-1))+','+(90-80*(v-min)/(max-min||1))).join(' ')+'"/></svg>'+points[0].join(' · ')+' → '+points.at(-1).join(' · '):'至少需要两天快照才能绘制趋势。')+'<p><a target="_blank" rel="noopener" href="'+url+'">打开 GitHub ↗</a>　<a target="_blank" rel="noopener" href="'+url+'/releases">版本记录 ↗</a></p>'+(r.v?'最近收录 '+esc(r.v.join(' · ')):'')
  $('detail').showModal()
