@@ -14,3 +14,5 @@
 - 我的收藏由浏览器打开时请求 xie3211 的公开 Star。没有登录功能，任何访客看到的都是该账号的公开收藏。未授权请求会受 GitHub 限流。修改 docs/app.js 中的账号即可换源。
 - 初次发布时，在 Settings → Pages → Build and deployment → Source 选择 GitHub Actions，再从 Actions → Radar → Run workflow 手动运行。计划时间为北京时间每天 08:17，可能延迟。工作流需要允许写入 main 和部署 Pages。公开仓库长期没有活动时定时任务可能暂停。
 - GitHub Pages 会公开展示页面和快照。请勿加入私有数据。没有使用付费模型或外部分析服务。
+
+即使尚未开启 Pages，也可以打开 Actions → Radar，选择成功的运行记录，在 Artifacts 下载 Personal-Intel-Station，解压后打开 index.html。每次构建保留 7 天。

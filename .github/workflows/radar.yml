@@ -1,5 +1,8 @@
 name: Radar
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/radar.yml', 'radar.py', 'docs/**']
   workflow_dispatch:
   schedule:
     - cron: '17 0 * * *'
@@ -22,7 +25,23 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add docs/data.js
           if ! git diff --cached --quiet; then git commit -m 'Refresh radar snapshots' && git push; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Personal-Intel-Station
+          path: docs
+          retention-days: 7
+      - id: site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          enabled=$(gh api "repos/$GITHUB_REPOSITORY" --jq .has_pages)
+          echo "enabled=$enabled" >> "$GITHUB_OUTPUT"
+          if [ "$enabled" != true ]; then
+            echo "Pages 尚未启用。请在 Settings → Pages 选择 GitHub Actions。" >> "$GITHUB_STEP_SUMMARY"
+          fi
       - uses: actions/upload-pages-artifact@v3
+        if: steps.site.outputs.enabled == 'true'
         with:
           path: docs
       - uses: actions/deploy-pages@v4
+        if: steps.site.outputs.enabled == 'true'
