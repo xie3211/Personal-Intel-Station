@@ -188,7 +188,7 @@ window.DATA={
    "h": {
     "2026-12-22": 125
    },
-   "featured": true,
+   "featured": false,
    "seen": "2026-12-22",
    "v": [
     "v6.1.0",
@@ -865,6 +865,49 @@ window.DATA={
     "SoC"
    ],
    "tags": [],
+   "created": "2016-10-24",
+   "archived": false,
+   "n": "ucb-bar/chipyard",
+   "g": "SoC",
+   "s": 2510,
+   "l": "Scala",
+   "d": "An Agile RISC-V SoC Design Framework with in-order cores, out-of-order cores, accelerators, and more",
+   "p": "2026-12-16",
+   "h": {
+    "2026-12-22": 2510
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": [
+    "1.15.0",
+    "2026-10-15"
+   ]
+  },
+  {
+   "cats": [
+    "SoC"
+   ],
+   "tags": [],
+   "created": "2016-09-06",
+   "archived": false,
+   "n": "ucb-bar/testchipip",
+   "g": "SoC",
+   "s": 93,
+   "l": "Scala",
+   "d": "",
+   "p": "2026-12-13",
+   "h": {
+    "2026-12-22": 93
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "SoC"
+   ],
+   "tags": [],
    "created": "2022-09-01",
    "archived": false,
    "n": "pulp-platform/cheshire",
@@ -1212,46 +1255,46 @@ window.DATA={
   },
   {
    "cats": [
-    "SoC"
+    "Chiplet"
    ],
    "tags": [],
-   "created": "2016-10-24",
+   "created": "2024-08-18",
    "archived": false,
-   "n": "ucb-bar/chipyard",
-   "g": "SoC",
-   "s": 2510,
-   "l": "Scala",
-   "d": "An Agile RISC-V SoC Design Framework with in-order cores, out-of-order cores, accelerators, and more",
-   "p": "2026-12-16",
-   "h": {
-    "2026-12-22": 2510
-   },
-   "featured": true,
-   "seen": "2026-12-22",
-   "v": [
-    "1.15.0",
-    "2026-10-15"
-   ]
-  },
-  {
-   "cats": [
-    "SoC"
-   ],
-   "tags": [],
-   "created": "2016-09-06",
-   "archived": false,
-   "n": "ucb-bar/testchipip",
-   "g": "SoC",
-   "s": 93,
-   "l": "Scala",
+   "n": "ABKGroup/ChipletPart",
+   "g": "Chiplet",
+   "s": 20,
+   "l": "C++",
    "d": "",
-   "p": "2026-12-13",
+   "p": "2026-10-31",
    "h": {
-    "2026-12-22": 93
+    "2026-12-22": 20
    },
    "featured": true,
    "seen": "2026-12-22",
    "v": null
+  },
+  {
+   "cats": [
+    "Chiplet"
+   ],
+   "tags": [],
+   "created": "2024-01-16",
+   "archived": false,
+   "n": "Yinxiao-Feng/chiplet-network-sim",
+   "g": "Chiplet",
+   "s": 72,
+   "l": "C++",
+   "d": "",
+   "p": "2026-10-15",
+   "h": {
+    "2026-12-22": 72
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": [
+    "ae",
+    "2024-05-10"
+   ]
   },
   {
    "cats": [
@@ -2715,12 +2758,12 @@ window.DATA={
    "archived": false,
    "n": "affaan-m/ECC",
    "g": "AI",
-   "s": 326440,
+   "s": 326442,
    "l": "JavaScript",
    "d": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 326440
+    "2026-12-22": 326442
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -2738,12 +2781,12 @@ window.DATA={
    "archived": false,
    "n": "deepseek-ai/deepseek-harness",
    "g": "AI",
-   "s": 298503,
+   "s": 298504,
    "l": "TypeScript",
    "d": "DeepSeek Harness: Everything is a Plugin.",
    "p": "2026-12-17",
    "h": {
-    "2026-12-22": 298503
+    "2026-12-22": 298504
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -2807,12 +2850,12 @@ window.DATA={
    "archived": false,
    "n": "DietrichGebert/ponytail",
    "g": "AI",
-   "s": 217912,
+   "s": 217914,
    "l": "JavaScript",
    "d": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
    "p": "2026-12-14",
    "h": {
-    "2026-12-22": 217912
+    "2026-12-22": 217914
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -2830,12 +2873,12 @@ window.DATA={
    "archived": false,
    "n": "stablyai/orca",
    "g": "AI",
-   "s": 203071,
+   "s": 203075,
    "l": "TypeScript",
    "d": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 203071
+    "2026-12-22": 203075
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -2945,12 +2988,12 @@ window.DATA={
    "archived": false,
    "n": "Leonxlnx/taste-skill",
    "g": "AI",
-   "s": 132172,
+   "s": 132173,
    "l": "JavaScript",
    "d": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 132172
+    "2026-12-22": 132173
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -2991,12 +3034,12 @@ window.DATA={
    "archived": false,
    "n": "thedotmack/claude-mem",
    "g": "AI",
-   "s": 123771,
+   "s": 123770,
    "l": "TypeScript",
    "d": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 123771
+    "2026-12-22": 123770
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -3037,12 +3080,12 @@ window.DATA={
    "archived": false,
    "n": "tt-a1i/archify",
    "g": "AI",
-   "s": 113104,
+   "s": 113105,
    "l": "JavaScript",
    "d": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 113104
+    "2026-12-22": 113105
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -3060,12 +3103,12 @@ window.DATA={
    "archived": false,
    "n": "K-Dense-AI/scientific-agent-skills",
    "g": "科研",
-   "s": 61299,
+   "s": 61300,
    "l": "Python",
    "d": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
    "p": "2026-12-21",
    "h": {
-    "2026-12-22": 61299
+    "2026-12-22": 61300
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -3582,29 +3625,6 @@ window.DATA={
     "Chiplet"
    ],
    "tags": [],
-   "created": "2024-01-16",
-   "archived": false,
-   "n": "Yinxiao-Feng/chiplet-network-sim",
-   "g": "Chiplet",
-   "s": 72,
-   "l": "C++",
-   "d": "",
-   "p": "2026-10-15",
-   "h": {
-    "2026-12-22": 72
-   },
-   "featured": false,
-   "seen": "2026-12-22",
-   "v": [
-    "ae",
-    "2024-05-10"
-   ]
-  },
-  {
-   "cats": [
-    "Chiplet"
-   ],
-   "tags": [],
    "created": "2026-05-22",
    "archived": false,
    "n": "amoslee2026/Babel",
@@ -3658,26 +3678,6 @@ window.DATA={
    "p": "2026-12-11",
    "h": {
     "2026-12-22": 22
-   },
-   "featured": false,
-   "seen": "2026-12-22",
-   "v": null
-  },
-  {
-   "cats": [
-    "Chiplet"
-   ],
-   "tags": [],
-   "created": "2024-08-18",
-   "archived": false,
-   "n": "ABKGroup/ChipletPart",
-   "g": "Chiplet",
-   "s": 20,
-   "l": "C++",
-   "d": "",
-   "p": "2026-10-31",
-   "h": {
-    "2026-12-22": 20
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -4009,12 +4009,12 @@ window.DATA={
    "archived": false,
    "n": "21ar/open-ui",
    "g": "综合",
-   "s": 557,
+   "s": 566,
    "l": "Swift",
    "d": "",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 557
+    "2026-12-22": 566
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -4029,12 +4029,12 @@ window.DATA={
    "archived": false,
    "n": "Destroyerterbarn/PClabs",
    "g": "综合",
-   "s": 254,
+   "s": 261,
    "l": "Perl",
    "d": "",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 254
+    "2026-12-22": 261
    },
    "featured": false,
    "seen": "2026-12-22",
