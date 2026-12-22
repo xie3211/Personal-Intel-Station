@@ -458,12 +458,12 @@ window.DATA={
   {
    "n": "pytorch/pytorch",
    "g": "科研",
-   "s": 106235,
+   "s": 106236,
    "l": "Python",
    "d": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 106235
+    "2026-12-22": 106236
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -1415,12 +1415,12 @@ window.DATA={
   {
    "n": "deepseek-ai/deepseek-harness",
    "g": "AI",
-   "s": 298495,
+   "s": 298496,
    "l": "TypeScript",
    "d": "DeepSeek Harness: Everything is a Plugin.",
    "p": "2026-12-17",
    "h": {
-    "2026-12-22": 298495
+    "2026-12-22": 298496
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1432,12 +1432,12 @@ window.DATA={
   {
    "n": "NousResearch/hermes-agent",
    "g": "AI",
-   "s": 275294,
+   "s": 275296,
    "l": "Python",
    "d": "The agent that grows with you",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 275294
+    "2026-12-22": 275296
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1449,12 +1449,12 @@ window.DATA={
   {
    "n": "firecrawl/firecrawl",
    "g": "AI",
-   "s": 222832,
+   "s": 222833,
    "l": "TypeScript",
    "d": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 222832
+    "2026-12-22": 222833
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1466,12 +1466,12 @@ window.DATA={
   {
    "n": "DietrichGebert/ponytail",
    "g": "AI",
-   "s": 217907,
+   "s": 217909,
    "l": "JavaScript",
    "d": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
    "p": "2026-12-14",
    "h": {
-    "2026-12-22": 217907
+    "2026-12-22": 217909
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1483,12 +1483,12 @@ window.DATA={
   {
    "n": "stablyai/orca",
    "g": "AI",
-   "s": 203023,
+   "s": 203031,
    "l": "TypeScript",
    "d": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 203023
+    "2026-12-22": 203031
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1534,12 +1534,12 @@ window.DATA={
   {
    "n": "langchain-ai/langchain",
    "g": "AI",
-   "s": 151067,
+   "s": 151068,
    "l": "Python",
    "d": "The agent engineering platform.",
    "p": "2026-12-21",
    "h": {
-    "2026-12-22": 151067
+    "2026-12-22": 151068
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1551,12 +1551,12 @@ window.DATA={
   {
    "n": "garrytan/gstack",
    "g": "AI",
-   "s": 145326,
+   "s": 145327,
    "l": "TypeScript",
    "d": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 145326
+    "2026-12-22": 145327
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1568,12 +1568,12 @@ window.DATA={
   {
    "n": "Leonxlnx/taste-skill",
    "g": "AI",
-   "s": 132170,
+   "s": 132171,
    "l": "JavaScript",
    "d": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 132170
+    "2026-12-22": 132171
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1619,12 +1619,12 @@ window.DATA={
   {
    "n": "paperclipai/paperclip",
    "g": "AI",
-   "s": 123603,
+   "s": 123604,
    "l": "TypeScript",
    "d": "The open-source app everyone uses to manage agents at work",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 123603
+    "2026-12-22": 123604
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1636,12 +1636,12 @@ window.DATA={
   {
    "n": "tt-a1i/archify",
    "g": "AI",
-   "s": 113101,
+   "s": 113102,
    "l": "JavaScript",
    "d": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 113101
+    "2026-12-22": 113102
    },
    "featured": false,
    "seen": "2026-12-22",
