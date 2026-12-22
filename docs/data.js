@@ -39,7 +39,7 @@ window.DATA={
    "h": {
     "2026-12-22": 3261
    },
-   "featured": true,
+   "featured": false,
    "seen": "2026-12-22",
    "v": [
     "cv32a60x-v6.0.0",
@@ -314,12 +314,12 @@ window.DATA={
   {
    "n": "huggingface/transformers",
    "g": "AI",
-   "s": 170120,
+   "s": 170122,
    "l": "Python",
    "d": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 170120
+    "2026-12-22": 170122
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -345,12 +345,12 @@ window.DATA={
   {
    "n": "ggml-org/llama.cpp",
    "g": "AI",
-   "s": 140159,
+   "s": 140163,
    "l": "C++",
    "d": "LLM inference in C/C++",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 140159
+    "2026-12-22": 140163
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -458,12 +458,12 @@ window.DATA={
   {
    "n": "pytorch/pytorch",
    "g": "科研",
-   "s": 106233,
+   "s": 106235,
    "l": "Python",
    "d": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 106233
+    "2026-12-22": 106235
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -1398,12 +1398,12 @@ window.DATA={
   {
    "n": "affaan-m/ECC",
    "g": "AI",
-   "s": 326430,
+   "s": 326433,
    "l": "JavaScript",
    "d": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 326430
+    "2026-12-22": 326433
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1415,12 +1415,12 @@ window.DATA={
   {
    "n": "deepseek-ai/deepseek-harness",
    "g": "AI",
-   "s": 298492,
+   "s": 298495,
    "l": "TypeScript",
    "d": "DeepSeek Harness: Everything is a Plugin.",
    "p": "2026-12-17",
    "h": {
-    "2026-12-22": 298492
+    "2026-12-22": 298495
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1432,12 +1432,12 @@ window.DATA={
   {
    "n": "NousResearch/hermes-agent",
    "g": "AI",
-   "s": 275291,
+   "s": 275294,
    "l": "Python",
    "d": "The agent that grows with you",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 275291
+    "2026-12-22": 275294
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1466,12 +1466,12 @@ window.DATA={
   {
    "n": "DietrichGebert/ponytail",
    "g": "AI",
-   "s": 217906,
+   "s": 217907,
    "l": "JavaScript",
    "d": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
    "p": "2026-12-14",
    "h": {
-    "2026-12-22": 217906
+    "2026-12-22": 217907
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1483,12 +1483,12 @@ window.DATA={
   {
    "n": "stablyai/orca",
    "g": "AI",
-   "s": 203011,
+   "s": 203023,
    "l": "TypeScript",
    "d": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 203011
+    "2026-12-22": 203023
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1517,12 +1517,12 @@ window.DATA={
   {
    "n": "Graphify-Labs/graphify",
    "g": "AI",
-   "s": 163694,
+   "s": 163696,
    "l": "Python",
    "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
    "p": "2026-12-20",
    "h": {
-    "2026-12-22": 163694
+    "2026-12-22": 163696
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1568,12 +1568,12 @@ window.DATA={
   {
    "n": "Leonxlnx/taste-skill",
    "g": "AI",
-   "s": 132168,
+   "s": 132170,
    "l": "JavaScript",
    "d": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 132168
+    "2026-12-22": 132170
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1602,12 +1602,12 @@ window.DATA={
   {
    "n": "thedotmack/claude-mem",
    "g": "AI",
-   "s": 123770,
+   "s": 123771,
    "l": "TypeScript",
    "d": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 123770
+    "2026-12-22": 123771
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1653,12 +1653,12 @@ window.DATA={
   {
    "n": "K-Dense-AI/scientific-agent-skills",
    "g": "科研",
-   "s": 61296,
+   "s": 61297,
    "l": "Python",
    "d": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
    "p": "2026-12-21",
    "h": {
-    "2026-12-22": 61296
+    "2026-12-22": 61297
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1826,7 +1826,7 @@ window.DATA={
    "s": 4502,
    "l": "TypeScript",
    "d": "The open-source AI workbench for scientific research",
-   "p": "2026-12-21",
+   "p": "2026-12-22",
    "h": {
     "2026-12-22": 4502
    },
