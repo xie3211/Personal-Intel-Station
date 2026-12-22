@@ -1,21 +1,66 @@
 window.DATA={
  "date": "2026-12-22",
+ "topics": {
+  "CPU": [
+   "RISC-V",
+   "乱序执行",
+   "Cache",
+   "分支预测"
+  ],
+  "NPU": [
+   "脉动阵列",
+   "AI 加速器",
+   "LLM 加速器",
+   "AI 编译器"
+  ],
+  "AI for Chip": [
+   "LLM for Verilog",
+   "AI 验证",
+   "AI for EDA",
+   "AI 物理设计",
+   "芯片设计 Agent"
+  ],
+  "SoC": [
+   "AXI / AMBA",
+   "NoC",
+   "DMA",
+   "内存控制器"
+  ]
+ },
  "rows": [
   {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [
+    "RISC-V",
+    "乱序执行",
+    "分支预测"
+   ],
+   "created": "2020-06-13",
+   "archived": false,
    "n": "OpenXiangShan/XiangShan",
    "g": "CPU",
-   "s": 7487,
+   "s": 7488,
    "l": "Scala",
    "d": "Open-source high-performance RISC-V processor",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 7487
+    "2026-12-22": 7488
    },
    "featured": true,
    "seen": "2026-12-22",
    "v": null
   },
   {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [
+    "RISC-V"
+   ],
+   "created": "2017-08-08",
+   "archived": false,
    "n": "lowRISC/ibex",
    "g": "CPU",
    "s": 2235,
@@ -30,6 +75,14 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [
+    "RISC-V"
+   ],
+   "created": "2018-01-23",
+   "archived": false,
    "n": "openhwfoundation/cva6",
    "g": "CPU",
    "s": 3261,
@@ -47,6 +100,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [],
+   "created": "2014-09-12",
+   "archived": false,
    "n": "chipsalliance/rocket-chip",
    "g": "CPU",
    "s": 3930,
@@ -64,6 +123,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [
+    "RISC-V"
+   ],
+   "created": "2017-03-08",
+   "archived": false,
    "n": "SpinalHDL/VexRiscv",
    "g": "CPU",
    "s": 3322,
@@ -78,6 +145,93 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [
+    "RISC-V",
+    "乱序执行"
+   ],
+   "created": "2014-01-21",
+   "archived": false,
+   "n": "riscv-boom/riscv-boom",
+   "g": "CPU",
+   "s": 2305,
+   "l": "Scala",
+   "d": "SonicBOOM: The Berkeley Out-of-Order Machine",
+   "p": "2026-12-13",
+   "h": {
+    "2026-12-22": 2305
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": [
+    "v3.0.0",
+    "2020-06-01"
+   ]
+  },
+  {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [
+    "Cache"
+   ],
+   "created": "2023-02-21",
+   "archived": false,
+   "n": "openhwfoundation/cv-hpdcache",
+   "g": "CPU",
+   "s": 125,
+   "l": "SystemVerilog",
+   "d": "RTL sources of the High-Performance L1 Dcache (HPDcache) for OpenHW CV cores",
+   "p": "2026-12-09",
+   "h": {
+    "2026-12-22": 125
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": [
+    "v6.1.0",
+    "2026-10-16"
+   ]
+  },
+  {
+   "cats": [
+    "CPU",
+    "体系结构模拟器"
+   ],
+   "tags": [
+    "Cache",
+    "分支预测"
+   ],
+   "created": "2017-06-30",
+   "archived": false,
+   "n": "ChampSim/ChampSim",
+   "g": "CPU",
+   "s": 799,
+   "l": "C++",
+   "d": "ChampSim is an open-source trace based simulator maintained at Texas A&M University and through the support of the computer architecture community.",
+   "p": "2026-11-13",
+   "h": {
+    "2026-12-22": 799
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": [
+    "2026-04",
+    "2026-04-10"
+   ]
+  },
+  {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "脉动阵列",
+    "AI 加速器"
+   ],
+   "created": "2018-10-31",
+   "archived": false,
    "n": "ucb-bar/gemmini",
    "g": "NPU",
    "s": 1649,
@@ -95,6 +249,15 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器",
+    "AI 编译器"
+   ],
+   "created": "2018-06-29",
+   "archived": false,
    "n": "Xilinx/finn",
    "g": "NPU",
    "s": 1115,
@@ -112,6 +275,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器"
+   ],
+   "created": "2017-09-26",
+   "archived": false,
    "n": "nvdla/hw",
    "g": "NPU",
    "s": 2231,
@@ -126,6 +297,14 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 编译器"
+   ],
+   "created": "2016-10-12",
+   "archived": false,
    "n": "apache/tvm",
    "g": "NPU",
    "s": 13973,
@@ -143,6 +322,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [],
+   "created": "2017-10-25",
+   "archived": false,
    "n": "fastmachinelearning/hls4ml",
    "g": "NPU",
    "s": 2256,
@@ -160,6 +345,85 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器",
+    "LLM 加速器"
+   ],
+   "created": "2023-06-01",
+   "archived": false,
+   "n": "mit-han-lab/llm-awq",
+   "g": "NPU",
+   "s": 3687,
+   "l": "Python",
+   "d": "[MLSys 2024 Best Paper Award] AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration",
+   "p": "2025-07-17",
+   "h": {
+    "2026-12-22": 3687
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "LLM 加速器"
+   ],
+   "created": "2024-08-05",
+   "archived": false,
+   "n": "microsoft/BitNet",
+   "g": "NPU",
+   "s": 42921,
+   "l": "C++",
+   "d": "Official inference framework for 1-bit LLMs",
+   "p": "2026-07-27",
+   "h": {
+    "2026-12-22": 42921
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 编译器"
+   ],
+   "created": "2020-07-30",
+   "archived": false,
+   "n": "llvm/torch-mlir",
+   "g": "NPU",
+   "s": 1965,
+   "l": "C++",
+   "d": "The Torch-MLIR project aims to provide first class support from the PyTorch ecosystem to the MLIR ecosystem.",
+   "p": "2026-12-17",
+   "h": {
+    "2026-12-22": 1965
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": [
+    "v20261101",
+    "2026-11-01"
+   ]
+  },
+  {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [
+    "LLM for Verilog",
+    "AI 验证"
+   ],
+   "created": "2023-08-14",
+   "archived": false,
    "n": "shailja-thakur/AutoChip",
    "g": "AI for Chip",
    "s": 65,
@@ -174,6 +438,15 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [
+    "AI for EDA",
+    "AI 物理设计"
+   ],
+   "created": "2022-11-07",
+   "archived": false,
    "n": "NVlabs/AutoDMP",
    "g": "AI for Chip",
    "s": 173,
@@ -188,6 +461,14 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [
+    "AI 物理设计"
+   ],
+   "created": "2019-02-28",
+   "archived": false,
    "n": "limbo018/DREAMPlace",
    "g": "AI for Chip",
    "s": 1077,
@@ -202,6 +483,14 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [
+    "AI for EDA"
+   ],
+   "created": "2021-11-02",
+   "archived": false,
    "n": "google-research/circuit_training",
    "g": "AI for Chip",
    "s": 1770,
@@ -216,6 +505,15 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [
+    "LLM for Verilog",
+    "AI 验证"
+   ],
+   "created": "2023-08-23",
+   "archived": false,
    "n": "NVlabs/verilog-eval",
    "g": "AI for Chip",
    "s": 505,
@@ -230,6 +528,12 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "EDA"
+   ],
+   "tags": [],
+   "created": "2019-10-28",
+   "archived": false,
    "n": "The-OpenROAD-Project/OpenROAD",
    "g": "EDA",
    "s": 3423,
@@ -247,6 +551,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "EDA"
+   ],
+   "tags": [],
+   "created": "2013-01-05",
+   "archived": false,
    "n": "YosysHQ/yosys",
    "g": "EDA",
    "s": 5003,
@@ -264,6 +574,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "EDA"
+   ],
+   "tags": [],
+   "created": "2019-06-13",
+   "archived": false,
    "n": "verilator/verilator",
    "g": "EDA",
    "s": 4205,
@@ -278,6 +594,12 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "EDA"
+   ],
+   "tags": [],
+   "created": "2013-06-12",
+   "archived": false,
    "n": "cocotb/cocotb",
    "g": "EDA",
    "s": 2628,
@@ -295,6 +617,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "EDA"
+   ],
+   "tags": [],
+   "created": "2023-01-16",
+   "archived": false,
    "n": "chipfoundry/openlane2",
    "g": "EDA",
    "s": 393,
@@ -312,14 +640,20 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2018-10-29",
+   "archived": false,
    "n": "huggingface/transformers",
    "g": "AI",
-   "s": 170122,
+   "s": 170123,
    "l": "Python",
    "d": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 170122
+    "2026-12-22": 170123
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -329,6 +663,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2022-09-08",
+   "archived": false,
    "n": "karpathy/nn-zero-to-hero",
    "g": "AI",
    "s": 26647,
@@ -343,14 +683,20 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2023-03-10",
+   "archived": false,
    "n": "ggml-org/llama.cpp",
    "g": "AI",
-   "s": 140163,
+   "s": 140169,
    "l": "C++",
    "d": "LLM inference in C/C++",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 140163
+    "2026-12-22": 140169
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -360,6 +706,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2024-11-19",
+   "archived": false,
    "n": "modelcontextprotocol/servers",
    "g": "AI",
    "s": 93070,
@@ -377,6 +729,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2023-08-09",
+   "archived": false,
    "n": "langchain-ai/langgraph",
    "g": "AI",
    "s": 46623,
@@ -394,6 +752,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "科研"
+   ],
+   "tags": [],
+   "created": "2011-10-27",
+   "archived": false,
    "n": "zotero/zotero",
    "g": "科研",
    "s": 16257,
@@ -408,6 +772,12 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "科研"
+   ],
+   "tags": [],
+   "created": "2016-06-03",
+   "archived": false,
    "n": "jupyterlab/jupyterlab",
    "g": "科研",
    "s": 15469,
@@ -425,6 +795,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "科研"
+   ],
+   "tags": [],
+   "created": "2026-03-16",
+   "archived": false,
    "n": "Meredith2328/fudan-mlsys-cn",
    "g": "科研",
    "s": 6,
@@ -439,6 +815,12 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "科研"
+   ],
+   "tags": [],
+   "created": "2011-03-09",
+   "archived": false,
    "n": "scipy/scipy",
    "g": "科研",
    "s": 15333,
@@ -456,14 +838,20 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "科研"
+   ],
+   "tags": [],
+   "created": "2016-08-13",
+   "archived": false,
    "n": "pytorch/pytorch",
    "g": "科研",
-   "s": 106236,
+   "s": 106237,
    "l": "Python",
    "d": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 106236
+    "2026-12-22": 106237
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -473,6 +861,493 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "SoC"
+   ],
+   "tags": [],
+   "created": "2022-09-01",
+   "archived": false,
+   "n": "pulp-platform/cheshire",
+   "g": "SoC",
+   "s": 395,
+   "l": "Verilog",
+   "d": "A minimal Linux-capable 64-bit RISC-V SoC built around CVA6",
+   "p": "2026-12-21",
+   "h": {
+    "2026-12-22": 395
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": [
+    "v0.3.1",
+    "2025-06-16"
+   ]
+  },
+  {
+   "cats": [
+    "SoC"
+   ],
+   "tags": [
+    "AXI / AMBA"
+   ],
+   "created": "2018-04-12",
+   "archived": false,
+   "n": "pulp-platform/axi",
+   "g": "SoC",
+   "s": 1782,
+   "l": "SystemVerilog",
+   "d": "AXI SystemVerilog synthesizable IP modules and verification infrastructure for high-performance on-chip communication",
+   "p": "2026-12-09",
+   "h": {
+    "2026-12-22": 1782
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": [
+    "v0.39.11",
+    "2026-09-08"
+   ]
+  },
+  {
+   "cats": [
+    "SoC"
+   ],
+   "tags": [
+    "AXI / AMBA"
+   ],
+   "created": "2018-07-30",
+   "archived": false,
+   "n": "alexforencich/verilog-axi",
+   "g": "SoC",
+   "s": 2200,
+   "l": "Verilog",
+   "d": "Verilog AXI components for FPGA implementation",
+   "p": "2025-02-27",
+   "h": {
+    "2026-12-22": 2200
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "SoC"
+   ],
+   "tags": [
+    "NoC"
+   ],
+   "created": "2023-06-19",
+   "archived": false,
+   "n": "pulp-platform/FlooNoC",
+   "g": "SoC",
+   "s": 395,
+   "l": "SystemVerilog",
+   "d": "A Fast, Low-Overhead On-chip Network",
+   "p": "2026-12-01",
+   "h": {
+    "2026-12-22": 395
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": [
+    "v0.9.0",
+    "2026-09-26"
+   ]
+  },
+  {
+   "cats": [
+    "SoC"
+   ],
+   "tags": [
+    "NoC"
+   ],
+   "created": "2014-03-17",
+   "archived": false,
+   "n": "booksim/booksim2",
+   "g": "SoC",
+   "s": 495,
+   "l": "C++",
+   "d": "BookSim 2.0",
+   "p": "2024-06-24",
+   "h": {
+    "2026-12-22": 495
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": [
+    "svn_classes",
+    "2014-06-07"
+   ]
+  },
+  {
+   "cats": [
+    "SoC"
+   ],
+   "tags": [
+    "DMA"
+   ],
+   "created": "2022-07-26",
+   "archived": false,
+   "n": "pulp-platform/iDMA",
+   "g": "SoC",
+   "s": 266,
+   "l": "SystemVerilog",
+   "d": "A modular, parametrizable, and highly flexible Data Movement Accelerator (DMA)",
+   "p": "2026-12-17",
+   "h": {
+    "2026-12-22": 266
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": [
+    "v0.7.4",
+    "2026-10-06"
+   ]
+  },
+  {
+   "cats": [
+    "SoC"
+   ],
+   "tags": [
+    "DMA"
+   ],
+   "created": "2019-01-08",
+   "archived": false,
+   "n": "alexforencich/verilog-pcie",
+   "g": "SoC",
+   "s": 1698,
+   "l": "Verilog",
+   "d": "Verilog PCI express components",
+   "p": "2024-04-26",
+   "h": {
+    "2026-12-22": 1698
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "SoC"
+   ],
+   "tags": [
+    "内存控制器"
+   ],
+   "created": "2015-02-22",
+   "archived": false,
+   "n": "enjoy-digital/litedram",
+   "g": "SoC",
+   "s": 603,
+   "l": "Python",
+   "d": "Small footprint and configurable DRAM core",
+   "p": "2026-12-19",
+   "h": {
+    "2026-12-22": 603
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": [
+    "manual-nightly",
+    "2026-11-11"
+   ]
+  },
+  {
+   "cats": [
+    "SoC",
+    "体系结构模拟器"
+   ],
+   "tags": [
+    "内存控制器"
+   ],
+   "created": "2023-08-21",
+   "archived": false,
+   "n": "CMU-SAFARI/ramulator2",
+   "g": "SoC",
+   "s": 749,
+   "l": "C++",
+   "d": "Ramulator 2.0 is a modern, modular, extensible, and fast cycle-accurate DRAM simulator. It provides support for agile implementation and evaluation of new memory system designs (e.g., new DRAM standards, emerging RowHammer mitigation techniques). Described in our IEEE CAL 2023 paper: https://arxiv.org/pdf/2308.11030.",
+   "p": "2026-11-04",
+   "h": {
+    "2026-12-22": 749
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "FPGA"
+   ],
+   "tags": [],
+   "created": "2018-08-01",
+   "archived": false,
+   "n": "YosysHQ/nextpnr",
+   "g": "FPGA",
+   "s": 1857,
+   "l": "C++",
+   "d": "nextpnr portable FPGA place and route tool",
+   "p": "2026-12-21",
+   "h": {
+    "2026-12-22": 1857
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": [
+    "nextpnr-0.11.1",
+    "2026-08-11"
+   ]
+  },
+  {
+   "cats": [
+    "FPGA"
+   ],
+   "tags": [],
+   "created": "2015-11-07",
+   "archived": false,
+   "n": "enjoy-digital/litex",
+   "g": "FPGA",
+   "s": 4264,
+   "l": "Python",
+   "d": "Build your hardware, easily!",
+   "p": "2026-12-15",
+   "h": {
+    "2026-12-22": 4264
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": [
+    "2026.08",
+    "2026-09-24"
+   ]
+  },
+  {
+   "cats": [
+    "FPGA"
+   ],
+   "tags": [],
+   "created": "2022-02-21",
+   "archived": false,
+   "n": "f4pga/f4pga",
+   "g": "FPGA",
+   "s": 29,
+   "l": "Python",
+   "d": "Documentation for F4PGA",
+   "p": "2023-10-03",
+   "h": {
+    "2026-12-22": 29
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "GPU"
+   ],
+   "tags": [],
+   "created": "2020-06-18",
+   "archived": false,
+   "n": "vortexgpgpu/vortex",
+   "g": "GPU",
+   "s": 2508,
+   "l": "C++",
+   "d": "",
+   "p": "2026-12-22",
+   "h": {
+    "2026-12-22": 2508
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": [
+    "v3.0",
+    "2026-06-09"
+   ]
+  },
+  {
+   "cats": [
+    "GPU"
+   ],
+   "tags": [],
+   "created": "2014-08-09",
+   "archived": false,
+   "n": "gpgpu-sim/gpgpu-sim_distribution",
+   "g": "GPU",
+   "s": 1793,
+   "l": "C++",
+   "d": "GPGPU-Sim provides a detailed simulation model of contemporary NVIDIA GPUs running CUDA and/or OpenCL workloads.  It includes support for features such as TensorCores and CUDA Dynamic Parallelism as well as a performance visualization tool, AerialVisoin, and an integrated energy model, GPUWattch.",
+   "p": "2026-10-03",
+   "h": {
+    "2026-12-22": 1793
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": [
+    "v4.2.1",
+    "2025-02-12"
+   ]
+  },
+  {
+   "cats": [
+    "GPU"
+   ],
+   "tags": [],
+   "created": "2014-09-05",
+   "archived": false,
+   "n": "VerticalResearchGroup/miaow",
+   "g": "GPU",
+   "s": 1475,
+   "l": "Verilog",
+   "d": "An open source GPU based off of the AMD Southern Islands ISA.",
+   "p": "2025-08-18",
+   "h": {
+    "2026-12-22": 1475
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": [
+    "0.01-taco-working",
+    "2016-08-16"
+   ]
+  },
+  {
+   "cats": [
+    "SoC"
+   ],
+   "tags": [],
+   "created": "2016-10-24",
+   "archived": false,
+   "n": "ucb-bar/chipyard",
+   "g": "SoC",
+   "s": 2510,
+   "l": "Scala",
+   "d": "An Agile RISC-V SoC Design Framework with in-order cores, out-of-order cores, accelerators, and more",
+   "p": "2026-12-16",
+   "h": {
+    "2026-12-22": 2510
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": [
+    "1.15.0",
+    "2026-10-15"
+   ]
+  },
+  {
+   "cats": [
+    "SoC"
+   ],
+   "tags": [],
+   "created": "2016-09-06",
+   "archived": false,
+   "n": "ucb-bar/testchipip",
+   "g": "SoC",
+   "s": 93,
+   "l": "Scala",
+   "d": "",
+   "p": "2026-12-13",
+   "h": {
+    "2026-12-22": 93
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "硬件验证"
+   ],
+   "tags": [],
+   "created": "2019-01-23",
+   "archived": false,
+   "n": "chipsalliance/riscv-dv",
+   "g": "硬件验证",
+   "s": 1394,
+   "l": "Python",
+   "d": "Random instruction generator for RISC-V processor verification",
+   "p": "2026-12-18",
+   "h": {
+    "2026-12-22": 1394
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "硬件验证"
+   ],
+   "tags": [],
+   "created": "2023-06-06",
+   "archived": false,
+   "n": "accellera-official/uvm-core",
+   "g": "硬件验证",
+   "s": 164,
+   "l": "SystemVerilog",
+   "d": "",
+   "p": "2024-09-03",
+   "h": {
+    "2026-12-22": 164
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": [
+    "2020.3.1",
+    "2024-09-03"
+   ]
+  },
+  {
+   "cats": [
+    "硬件验证"
+   ],
+   "tags": [],
+   "created": "2017-01-22",
+   "archived": false,
+   "n": "YosysHQ/sby",
+   "g": "硬件验证",
+   "s": 580,
+   "l": "Python",
+   "d": "SBY -- Front-end for Yosys-based formal verification flows",
+   "p": "2026-12-15",
+   "h": {
+    "2026-12-22": 580
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "体系结构模拟器"
+   ],
+   "tags": [],
+   "created": "2014-12-02",
+   "archived": false,
+   "n": "gem5/gem5",
+   "g": "体系结构模拟器",
+   "s": 2985,
+   "l": "C++",
+   "d": "The official repository for the gem5 computer-system architecture simulator.",
+   "p": "2026-12-22",
+   "h": {
+    "2026-12-22": 2985
+   },
+   "featured": true,
+   "seen": "2026-12-22",
+   "v": [
+    "v26.0.0.0",
+    "2026-10-21"
+   ]
+  },
+  {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [
+    "RISC-V"
+   ],
+   "created": "2015-08-20",
+   "archived": false,
    "n": "unicorn-engine/unicorn",
    "g": "CPU",
    "s": 9688,
@@ -490,6 +1365,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [
+    "RISC-V"
+   ],
+   "created": "2018-08-19",
+   "archived": false,
    "n": "darklife/darkriscv",
    "g": "CPU",
    "s": 2652,
@@ -504,6 +1387,14 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [
+    "RISC-V"
+   ],
+   "created": "2020-07-29",
+   "archived": false,
    "n": "riscv-mcu/e203_hbirdv2",
    "g": "CPU",
    "s": 2016,
@@ -518,6 +1409,14 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [
+    "RISC-V"
+   ],
+   "created": "2016-02-18",
+   "archived": false,
    "n": "openhwfoundation/cv32e40p",
    "g": "CPU",
    "s": 1347,
@@ -535,6 +1434,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [
+    "RISC-V"
+   ],
+   "created": "2021-09-24",
+   "archived": false,
    "n": "splinedrive/kianRiscV",
    "g": "CPU",
    "s": 1134,
@@ -552,6 +1459,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [
+    "RISC-V"
+   ],
+   "created": "2021-03-05",
+   "archived": false,
    "n": "pulp-platform/ara",
    "g": "CPU",
    "s": 584,
@@ -569,6 +1484,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [
+    "RISC-V"
+   ],
+   "created": "2019-08-28",
+   "archived": false,
    "n": "mrLSD/riscv-fs",
    "g": "CPU",
    "s": 291,
@@ -586,6 +1509,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [
+    "RISC-V"
+   ],
+   "created": "2020-05-03",
+   "archived": false,
    "n": "rafaelcalcada/rvx",
    "g": "CPU",
    "s": 208,
@@ -603,6 +1534,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [
+    "RISC-V"
+   ],
+   "created": "2020-01-21",
+   "archived": false,
    "n": "MaxXSoft/Fuxi",
    "g": "CPU",
    "s": 187,
@@ -620,6 +1559,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [
+    "RISC-V"
+   ],
+   "created": "2020-05-25",
+   "archived": false,
    "n": "merledu/nucleusrv",
    "g": "CPU",
    "s": 82,
@@ -634,6 +1581,15 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [
+    "RISC-V",
+    "乱序执行"
+   ],
+   "created": "2026-09-06",
+   "archived": false,
    "n": "FURSOY/fursoy-cpu",
    "g": "CPU",
    "s": 73,
@@ -651,6 +1607,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [
+    "RISC-V"
+   ],
+   "created": "2022-12-30",
+   "archived": false,
    "n": "proteus-core/proteus",
    "g": "CPU",
    "s": 65,
@@ -668,6 +1632,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [],
+   "created": "2024-09-28",
+   "archived": false,
    "n": "ryukzak/wrench",
    "g": "CPU",
    "s": 46,
@@ -685,6 +1655,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "CPU"
+   ],
+   "tags": [],
+   "created": "2025-05-25",
+   "archived": false,
    "n": "forestfoxx/awesome-hardware-fuzzing",
    "g": "CPU",
    "s": 34,
@@ -699,6 +1675,14 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器"
+   ],
+   "created": "2016-10-06",
+   "archived": false,
    "n": "lablup/backend.ai",
    "g": "NPU",
    "s": 689,
@@ -716,6 +1700,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器"
+   ],
+   "created": "2023-07-21",
+   "archived": false,
    "n": "cornell-zhang/allo",
    "g": "NPU",
    "s": 435,
@@ -730,6 +1722,15 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器",
+    "AI 编译器"
+   ],
+   "created": "2026-09-16",
+   "archived": false,
    "n": "Gxj230958/TritonMigrationBench",
    "g": "NPU",
    "s": 242,
@@ -744,6 +1745,14 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器"
+   ],
+   "created": "2025-06-29",
+   "archived": false,
    "n": "omni-ai-npu/omni-infer",
    "g": "NPU",
    "s": 134,
@@ -758,6 +1767,14 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器"
+   ],
+   "created": "2024-09-12",
+   "archived": false,
    "n": "Project-HAMi/HAMi-WebUI",
    "g": "NPU",
    "s": 101,
@@ -775,6 +1792,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器"
+   ],
+   "created": "2021-06-21",
+   "archived": false,
    "n": "yonseicasl/NPUsim",
    "g": "NPU",
    "s": 58,
@@ -792,6 +1817,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器"
+   ],
+   "created": "2026-05-29",
+   "archived": false,
    "n": "xPU-IO/Phoenix",
    "g": "NPU",
    "s": 42,
@@ -806,6 +1839,14 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器"
+   ],
+   "created": "2026-09-16",
+   "archived": false,
    "n": "moezdil/siltide",
    "g": "NPU",
    "s": 38,
@@ -823,6 +1864,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器"
+   ],
+   "created": "2025-04-24",
+   "archived": false,
    "n": "DEEPX-AI/dx-runtime",
    "g": "NPU",
    "s": 25,
@@ -840,6 +1889,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器"
+   ],
+   "created": "2026-07-16",
+   "archived": false,
    "n": "MicroPerceptron/virtio-accel",
    "g": "NPU",
    "s": 25,
@@ -857,6 +1914,15 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器",
+    "AI 编译器"
+   ],
+   "created": "2026-02-23",
+   "archived": false,
    "n": "yijunyu/tile-rs",
    "g": "NPU",
    "s": 20,
@@ -874,6 +1940,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器"
+   ],
+   "created": "2024-08-03",
+   "archived": false,
    "n": "SNU-VLSI-DRAM/HB-NPU-simulator",
    "g": "NPU",
    "s": 15,
@@ -888,6 +1962,14 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器"
+   ],
+   "created": "2025-11-12",
+   "archived": false,
    "n": "yonseicasl/NPUWattch",
    "g": "NPU",
    "s": 15,
@@ -902,6 +1984,15 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器",
+    "AI 编译器"
+   ],
+   "created": "2026-12-21",
+   "archived": false,
    "n": "Argus-Neural-Fabric/NPU4FPGA",
    "g": "NPU",
    "s": 9,
@@ -919,6 +2010,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器"
+   ],
+   "created": "2026-11-17",
+   "archived": false,
    "n": "hetero-ai-profiler/unified-ai-profiler",
    "g": "NPU",
    "s": 8,
@@ -933,6 +2032,16 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [
+    "LLM for Verilog",
+    "AI 验证",
+    "芯片设计 Agent"
+   ],
+   "created": "2026-04-12",
+   "archived": false,
    "n": "bjwanneng/veriflow-cc",
    "g": "AI for Chip",
    "s": 56,
@@ -947,6 +2056,16 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [
+    "LLM for Verilog",
+    "AI 验证",
+    "芯片设计 Agent"
+   ],
+   "created": "2026-08-18",
+   "archived": false,
    "n": "boldaxolotl/booley",
    "g": "AI for Chip",
    "s": 36,
@@ -964,6 +2083,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [
+    "芯片设计 Agent"
+   ],
+   "created": "2026-10-26",
+   "archived": false,
    "n": "al-nafisah/fpga-project-analyzer",
    "g": "AI for Chip",
    "s": 31,
@@ -978,6 +2105,15 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [
+    "LLM for Verilog",
+    "AI 物理设计"
+   ],
+   "created": "2026-10-08",
+   "archived": false,
    "n": "Abdelhayali/CircuitPilot",
    "g": "AI for Chip",
    "s": 20,
@@ -995,6 +2131,17 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [
+    "LLM for Verilog",
+    "AI 验证",
+    "AI for EDA",
+    "芯片设计 Agent"
+   ],
+   "created": "2026-11-20",
+   "archived": false,
    "n": "PundarikakshNTripathi/silicon-forge",
    "g": "AI for Chip",
    "s": 10,
@@ -1012,6 +2159,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [
+    "LLM for Verilog"
+   ],
+   "created": "2026-10-20",
+   "archived": false,
    "n": "llm-guru-stack/build-gpu-from-scratch",
    "g": "AI for Chip",
    "s": 5,
@@ -1026,6 +2181,15 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [
+    "LLM for Verilog",
+    "AI 验证"
+   ],
+   "created": "2026-07-05",
+   "archived": false,
    "n": "meetbhadra701-cloud/GateTruth",
    "g": "AI for Chip",
    "s": 5,
@@ -1043,6 +2207,15 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [
+    "LLM for Verilog",
+    "芯片设计 Agent"
+   ],
+   "created": "2025-11-27",
+   "archived": false,
    "n": "naman-ranka/siliconcrew",
    "g": "AI for Chip",
    "s": 4,
@@ -1060,6 +2233,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [
+    "LLM for Verilog"
+   ],
+   "created": "2026-09-07",
+   "archived": false,
    "n": "evlo-malik/llm-to-rtl",
    "g": "AI for Chip",
    "s": 4,
@@ -1074,6 +2255,12 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [],
+   "created": "2026-08-26",
+   "archived": false,
    "n": "SiririComun/Cog",
    "g": "AI for Chip",
    "s": 4,
@@ -1091,6 +2278,14 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [
+    "LLM for Verilog"
+   ],
+   "created": "2025-07-30",
+   "archived": false,
    "n": "stevehoover/LLM_TLV",
    "g": "AI for Chip",
    "s": 3,
@@ -1105,6 +2300,15 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [
+    "LLM for Verilog",
+    "AI 验证"
+   ],
+   "created": "2024-09-24",
+   "archived": false,
    "n": "yyh-sjtu/LLM_based_Verilog_GenEval",
    "g": "AI for Chip",
    "s": 3,
@@ -1119,6 +2323,14 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [
+    "LLM for Verilog"
+   ],
+   "created": "2026-10-01",
+   "archived": false,
    "n": "jinnidai2008/verilog-workbench",
    "g": "AI for Chip",
    "s": 3,
@@ -1133,6 +2345,12 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [],
+   "created": "2026-12-20",
+   "archived": false,
    "n": "siderix/sllm",
    "g": "AI for Chip",
    "s": 3,
@@ -1150,6 +2368,15 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [
+    "LLM for Verilog",
+    "AI 验证"
+   ],
+   "created": "2026-09-12",
+   "archived": false,
    "n": "wuqian-tang/RTLREX",
    "g": "AI for Chip",
    "s": 3,
@@ -1164,6 +2391,12 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "EDA"
+   ],
+   "tags": [],
+   "created": "2014-02-18",
+   "archived": false,
    "n": "olofk/fusesoc",
    "g": "EDA",
    "s": 1497,
@@ -1181,6 +2414,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "EDA"
+   ],
+   "tags": [],
+   "created": "2015-06-26",
+   "archived": false,
    "n": "verilog-to-routing/vtr-verilog-to-routing",
    "g": "EDA",
    "s": 1291,
@@ -1198,6 +2437,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "EDA"
+   ],
+   "tags": [],
+   "created": "2020-12-10",
+   "archived": false,
    "n": "siliconcompiler/siliconcompiler",
    "g": "EDA",
    "s": 1250,
@@ -1215,6 +2460,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "EDA"
+   ],
+   "tags": [],
+   "created": "2020-07-28",
+   "archived": false,
    "n": "The-OpenROAD-Project/OpenROAD-flow-scripts",
    "g": "EDA",
    "s": 863,
@@ -1229,6 +2480,12 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "EDA"
+   ],
+   "tags": [],
+   "created": "2018-05-09",
+   "archived": false,
    "n": "olofk/edalize",
    "g": "EDA",
    "s": 812,
@@ -1246,6 +2503,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "EDA"
+   ],
+   "tags": [],
+   "created": "2019-04-10",
+   "archived": false,
    "n": "rggen/rggen",
    "g": "EDA",
    "s": 481,
@@ -1263,6 +2526,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "EDA"
+   ],
+   "tags": [],
+   "created": "2026-05-08",
+   "archived": false,
    "n": "Eriemon/verilog-generator",
    "g": "EDA",
    "s": 392,
@@ -1280,6 +2549,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "EDA"
+   ],
+   "tags": [],
+   "created": "2020-04-05",
+   "archived": false,
    "n": "SystemRDL/PeakRDL",
    "g": "EDA",
    "s": 232,
@@ -1297,6 +2572,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "EDA"
+   ],
+   "tags": [],
+   "created": "2019-06-08",
+   "archived": false,
    "n": "AUCOHL/Fault",
    "g": "EDA",
    "s": 215,
@@ -1314,6 +2595,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "EDA"
+   ],
+   "tags": [],
+   "created": "2021-10-21",
+   "archived": false,
    "n": "ics-jku/wal",
    "g": "EDA",
    "s": 191,
@@ -1331,6 +2618,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "EDA"
+   ],
+   "tags": [],
+   "created": "2026-03-17",
+   "archived": false,
    "n": "openlab-x/OpenCircuitX",
    "g": "EDA",
    "s": 189,
@@ -1348,6 +2641,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "EDA"
+   ],
+   "tags": [],
+   "created": "2026-03-12",
+   "archived": false,
    "n": "mapleleavessssssss-wq/vivado-mcp",
    "g": "EDA",
    "s": 186,
@@ -1365,6 +2664,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "EDA"
+   ],
+   "tags": [],
+   "created": "2021-10-08",
+   "archived": false,
    "n": "keplertech/naja",
    "g": "EDA",
    "s": 174,
@@ -1379,6 +2684,12 @@ window.DATA={
    "v": null
   },
   {
+   "cats": [
+    "EDA"
+   ],
+   "tags": [],
+   "created": "2017-12-31",
+   "archived": false,
    "n": "TimRudy/ice-chips-verilog",
    "g": "EDA",
    "s": 161,
@@ -1396,14 +2707,20 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2026-01-18",
+   "archived": false,
    "n": "affaan-m/ECC",
    "g": "AI",
-   "s": 326433,
+   "s": 326440,
    "l": "JavaScript",
    "d": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 326433
+    "2026-12-22": 326440
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1413,14 +2730,20 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2026-08-13",
+   "archived": false,
    "n": "deepseek-ai/deepseek-harness",
    "g": "AI",
-   "s": 298496,
+   "s": 298503,
    "l": "TypeScript",
    "d": "DeepSeek Harness: Everything is a Plugin.",
    "p": "2026-12-17",
    "h": {
-    "2026-12-22": 298496
+    "2026-12-22": 298503
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1430,14 +2753,20 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2025-07-22",
+   "archived": false,
    "n": "NousResearch/hermes-agent",
    "g": "AI",
-   "s": 275296,
+   "s": 275300,
    "l": "Python",
    "d": "The agent that grows with you",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 275296
+    "2026-12-22": 275300
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1447,14 +2776,20 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2024-04-15",
+   "archived": false,
    "n": "firecrawl/firecrawl",
    "g": "AI",
-   "s": 222833,
+   "s": 222834,
    "l": "TypeScript",
    "d": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 222833
+    "2026-12-22": 222834
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1464,14 +2799,20 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2026-06-12",
+   "archived": false,
    "n": "DietrichGebert/ponytail",
    "g": "AI",
-   "s": 217909,
+   "s": 217912,
    "l": "JavaScript",
    "d": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
    "p": "2026-12-14",
    "h": {
-    "2026-12-22": 217909
+    "2026-12-22": 217912
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1481,14 +2822,20 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2026-03-17",
+   "archived": false,
    "n": "stablyai/orca",
    "g": "AI",
-   "s": 203031,
+   "s": 203071,
    "l": "TypeScript",
    "d": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 203031
+    "2026-12-22": 203071
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1498,6 +2845,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2023-03-16",
+   "archived": false,
    "n": "Significant-Gravitas/AutoGPT",
    "g": "AI",
    "s": 188668,
@@ -1515,14 +2868,20 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2026-04-03",
+   "archived": false,
    "n": "Graphify-Labs/graphify",
    "g": "AI",
-   "s": 163696,
+   "s": 163698,
    "l": "Python",
    "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
    "p": "2026-12-20",
    "h": {
-    "2026-12-22": 163696
+    "2026-12-22": 163698
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1532,14 +2891,20 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2022-10-17",
+   "archived": false,
    "n": "langchain-ai/langchain",
    "g": "AI",
-   "s": 151068,
+   "s": 151069,
    "l": "Python",
    "d": "The agent engineering platform.",
    "p": "2026-12-21",
    "h": {
-    "2026-12-22": 151068
+    "2026-12-22": 151069
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1549,14 +2914,20 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2026-03-11",
+   "archived": false,
    "n": "garrytan/gstack",
    "g": "AI",
-   "s": 145327,
+   "s": 145328,
    "l": "TypeScript",
    "d": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 145327
+    "2026-12-22": 145328
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1566,14 +2937,20 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2026-02-19",
+   "archived": false,
    "n": "Leonxlnx/taste-skill",
    "g": "AI",
-   "s": 132171,
+   "s": 132172,
    "l": "JavaScript",
    "d": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 132171
+    "2026-12-22": 132172
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1583,14 +2960,20 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2024-10-31",
+   "archived": false,
    "n": "browser-use/browser-use",
    "g": "AI",
-   "s": 124081,
+   "s": 124082,
    "l": "Python",
    "d": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
    "p": "2026-12-21",
    "h": {
-    "2026-12-22": 124081
+    "2026-12-22": 124082
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1600,6 +2983,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2025-08-31",
+   "archived": false,
    "n": "thedotmack/claude-mem",
    "g": "AI",
    "s": 123771,
@@ -1617,14 +3006,20 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2026-03-02",
+   "archived": false,
    "n": "paperclipai/paperclip",
    "g": "AI",
-   "s": 123604,
+   "s": 123606,
    "l": "TypeScript",
    "d": "The open-source app everyone uses to manage agents at work",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 123604
+    "2026-12-22": 123606
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1634,14 +3029,20 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2026-04-15",
+   "archived": false,
    "n": "tt-a1i/archify",
    "g": "AI",
-   "s": 113102,
+   "s": 113104,
    "l": "JavaScript",
    "d": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
    "p": "2026-12-22",
    "h": {
-    "2026-12-22": 113102
+    "2026-12-22": 113104
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1651,14 +3052,20 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "科研"
+   ],
+   "tags": [],
+   "created": "2025-10-19",
+   "archived": false,
    "n": "K-Dense-AI/scientific-agent-skills",
    "g": "科研",
-   "s": 61297,
+   "s": 61299,
    "l": "Python",
    "d": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
    "p": "2026-12-21",
    "h": {
-    "2026-12-22": 61297
+    "2026-12-22": 61299
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -1668,6 +3075,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "科研"
+   ],
+   "tags": [],
+   "created": "2022-07-18",
+   "archived": false,
    "n": "tracel-ai/burn",
    "g": "科研",
    "s": 16505,
@@ -1685,6 +3098,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "科研"
+   ],
+   "tags": [],
+   "created": "2015-12-12",
+   "archived": false,
    "n": "goplus/xgo",
    "g": "科研",
    "s": 9504,
@@ -1702,6 +3121,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "科研"
+   ],
+   "tags": [],
+   "created": "2017-03-25",
+   "archived": false,
    "n": "gonum/gonum",
    "g": "科研",
    "s": 8463,
@@ -1719,6 +3144,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "科研"
+   ],
+   "tags": [],
+   "created": "2016-03-24",
+   "archived": false,
    "n": "stdlib-js/stdlib",
    "g": "科研",
    "s": 6060,
@@ -1736,6 +3167,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "科研"
+   ],
+   "tags": [],
+   "created": "2014-12-17",
+   "archived": false,
    "n": "mlpack/mlpack",
    "g": "科研",
    "s": 5748,
@@ -1753,6 +3190,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "科研"
+   ],
+   "tags": [],
+   "created": "2022-08-04",
+   "archived": false,
    "n": "ProjectPhysX/FluidX3D",
    "g": "科研",
    "s": 5426,
@@ -1770,6 +3213,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "科研"
+   ],
+   "tags": [],
+   "created": "2014-01-08",
+   "archived": false,
    "n": "spack/spack",
    "g": "科研",
    "s": 5196,
@@ -1787,6 +3236,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "科研"
+   ],
+   "tags": [],
+   "created": "2014-10-28",
+   "archived": false,
    "n": "arrayfire/arrayfire",
    "g": "科研",
    "s": 4921,
@@ -1804,6 +3259,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "科研"
+   ],
+   "tags": [],
+   "created": "2018-04-05",
+   "archived": false,
    "n": "rust-ml/linfa",
    "g": "科研",
    "s": 4792,
@@ -1821,6 +3282,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "科研"
+   ],
+   "tags": [],
+   "created": "2026-07-03",
+   "archived": false,
    "n": "synthetic-sciences/openscience",
    "g": "科研",
    "s": 4502,
@@ -1838,6 +3305,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "科研"
+   ],
+   "tags": [],
+   "created": "2014-08-04",
+   "archived": false,
    "n": "rust-ndarray/ndarray",
    "g": "科研",
    "s": 4360,
@@ -1855,6 +3328,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "科研"
+   ],
+   "tags": [],
+   "created": "2026-07-03",
+   "archived": false,
    "n": "aipoch/open-science",
    "g": "科研",
    "s": 4116,
@@ -1872,6 +3351,12 @@ window.DATA={
    ]
   },
   {
+   "cats": [
+    "科研"
+   ],
+   "tags": [],
+   "created": "2018-02-07",
+   "archived": false,
    "n": "dpilger26/NumCpp",
    "g": "科研",
    "s": 3977,
@@ -1886,6 +3371,802 @@ window.DATA={
    "v": [
     "Version_2.18.0",
     "2026-11-21"
+   ]
+  },
+  {
+   "cats": [
+    "SoC"
+   ],
+   "tags": [],
+   "created": "2020-06-23",
+   "archived": false,
+   "n": "stnolting/neorv32",
+   "g": "SoC",
+   "s": 2337,
+   "l": "VHDL",
+   "d": "🖥️ A small, customizable and extensible MCU-class 32-bit RISC-V soft-core CPU and microcontroller-like SoC written in platform-independent VHDL.",
+   "p": "2026-12-22",
+   "h": {
+    "2026-12-22": 2337
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": [
+    "v1.13.9",
+    "2026-12-06"
+   ]
+  },
+  {
+   "cats": [
+    "FPGA"
+   ],
+   "tags": [],
+   "created": "2011-12-16",
+   "archived": false,
+   "n": "openwall/john",
+   "g": "FPGA",
+   "s": 14066,
+   "l": "C",
+   "d": "John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs",
+   "p": "2026-12-13",
+   "h": {
+    "2026-12-22": 14066
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "FPGA"
+   ],
+   "tags": [],
+   "created": "2014-09-19",
+   "archived": false,
+   "n": "logisim-evolution/logisim-evolution",
+   "g": "FPGA",
+   "s": 8059,
+   "l": "Java",
+   "d": "Digital logic design tool and simulator",
+   "p": "2026-12-21",
+   "h": {
+    "2026-12-22": 8059
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": [
+    "v5.1.0",
+    "2026-11-26"
+   ]
+  },
+  {
+   "cats": [
+    "FPGA"
+   ],
+   "tags": [],
+   "created": "2019-11-08",
+   "archived": false,
+   "n": "open-sdr/openwifi",
+   "g": "FPGA",
+   "s": 4916,
+   "l": "C",
+   "d": "open-source IEEE 802.11 WiFi baseband FPGA (chip) design: driver, software",
+   "p": "2026-11-16",
+   "h": {
+    "2026-12-22": 4916
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": [
+    "v1.5.0",
+    "2025-08-06"
+   ]
+  },
+  {
+   "cats": [
+    "GPU"
+   ],
+   "tags": [],
+   "created": "2025-03-17",
+   "archived": false,
+   "n": "google-deepmind/mujoco_warp",
+   "g": "GPU",
+   "s": 1728,
+   "l": "Python",
+   "d": "GPU-optimized version of the MuJoCo physics simulator, designed for NVIDIA hardware.",
+   "p": "2026-12-22",
+   "h": {
+    "2026-12-22": 1728
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": [
+    "v4.2.0",
+    "2026-12-16"
+   ]
+  },
+  {
+   "cats": [
+    "GPU"
+   ],
+   "tags": [],
+   "created": "2020-06-19",
+   "archived": false,
+   "n": "WaterLily-jl/WaterLily.jl",
+   "g": "GPU",
+   "s": 862,
+   "l": "Julia",
+   "d": "Fast and simple fluid simulator in Julia",
+   "p": "2026-12-21",
+   "h": {
+    "2026-12-22": 862
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": [
+    "v1.13.0",
+    "2026-12-15"
+   ]
+  },
+  {
+   "cats": [
+    "GPU"
+   ],
+   "tags": [],
+   "created": "2026-10-28",
+   "archived": false,
+   "n": "x86sim/x86sim",
+   "g": "GPU",
+   "s": 779,
+   "l": "Rust",
+   "d": "Run Apple's iOS Simulator on a regular Linux PC, no Mac required. Boots the real iOS 27 simulator by translating it on the fly, with graphics on your GPU.",
+   "p": "2026-12-22",
+   "h": {
+    "2026-12-22": 779
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": [
+    "v0.18.0",
+    "2026-12-19"
+   ]
+  },
+  {
+   "cats": [
+    "GPU"
+   ],
+   "tags": [],
+   "created": "2026-11-21",
+   "archived": false,
+   "n": "Developing-Gamer/agent-sim",
+   "g": "GPU",
+   "s": 736,
+   "l": "Rust",
+   "d": "MacOS & iOS simulators for AI agents, on Linux VMs (No GPU).",
+   "p": "2026-12-13",
+   "h": {
+    "2026-12-22": 736
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": [
+    "v0.3.1",
+    "2026-12-13"
+   ]
+  },
+  {
+   "cats": [
+    "GPU"
+   ],
+   "tags": [],
+   "created": "2018-12-17",
+   "archived": false,
+   "n": "Qiskit/qiskit-aer",
+   "g": "GPU",
+   "s": 728,
+   "l": "C++",
+   "d": "Aer is a high performance simulator for quantum circuits that includes noise models",
+   "p": "2026-11-24",
+   "h": {
+    "2026-12-22": 728
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": [
+    "0.18.4",
+    "2026-11-17"
+   ]
+  },
+  {
+   "cats": [
+    "Chiplet"
+   ],
+   "tags": [],
+   "created": "2024-01-16",
+   "archived": false,
+   "n": "Yinxiao-Feng/chiplet-network-sim",
+   "g": "Chiplet",
+   "s": 72,
+   "l": "C++",
+   "d": "",
+   "p": "2026-10-15",
+   "h": {
+    "2026-12-22": 72
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": [
+    "ae",
+    "2024-05-10"
+   ]
+  },
+  {
+   "cats": [
+    "Chiplet"
+   ],
+   "tags": [],
+   "created": "2026-05-22",
+   "archived": false,
+   "n": "amoslee2026/Babel",
+   "g": "Chiplet",
+   "s": 54,
+   "l": "Verilog",
+   "d": "AI-native Chiplet design flow based on open-source EDA toolchain",
+   "p": "2026-10-29",
+   "h": {
+    "2026-12-22": 54
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "Chiplet"
+   ],
+   "tags": [],
+   "created": "2025-04-09",
+   "archived": false,
+   "n": "BravechipSpace/ChipletRing-APPSDK",
+   "g": "Chiplet",
+   "s": 36,
+   "l": "Objective-C",
+   "d": "勇芯科技旗下的一个智能戒指SDK仓库。",
+   "p": "2026-12-21",
+   "h": {
+    "2026-12-22": 36
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": [
+    "ChipletRing-1.8.10-android",
+    "2026-12-11"
+   ]
+  },
+  {
+   "cats": [
+    "Chiplet"
+   ],
+   "tags": [],
+   "created": "2026-07-21",
+   "archived": false,
+   "n": "ROCm/fleet-chiplet-megakernel",
+   "g": "Chiplet",
+   "s": 22,
+   "l": "Cuda",
+   "d": "",
+   "p": "2026-12-11",
+   "h": {
+    "2026-12-22": 22
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "Chiplet"
+   ],
+   "tags": [],
+   "created": "2024-08-18",
+   "archived": false,
+   "n": "ABKGroup/ChipletPart",
+   "g": "Chiplet",
+   "s": 20,
+   "l": "C++",
+   "d": "",
+   "p": "2026-10-31",
+   "h": {
+    "2026-12-22": 20
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "硬件验证"
+   ],
+   "tags": [],
+   "created": "2019-11-29",
+   "archived": false,
+   "n": "openhwfoundation/core-v-verif",
+   "g": "硬件验证",
+   "s": 751,
+   "l": "Assembly",
+   "d": "Functional verification project for the CORE-V family of RISC-V cores.",
+   "p": "2026-11-23",
+   "h": {
+    "2026-12-22": 751
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": [
+    "cv32e40p_v1.8.3",
+    "2024-07-11"
+   ]
+  },
+  {
+   "cats": [
+    "硬件验证"
+   ],
+   "tags": [],
+   "created": "2022-06-11",
+   "archived": false,
+   "n": "maximecb/uvm",
+   "g": "硬件验证",
+   "s": 633,
+   "l": "Rust",
+   "d": "Fun, portable, minimalistic virtual machine.",
+   "p": "2026-10-28",
+   "h": {
+    "2026-12-22": 633
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "硬件验证"
+   ],
+   "tags": [],
+   "created": "2018-09-22",
+   "archived": false,
+   "n": "taichi-ishitani/tvip-axi",
+   "g": "硬件验证",
+   "s": 489,
+   "l": "SystemVerilog",
+   "d": "AMBA AXI VIP",
+   "p": "2026-10-01",
+   "h": {
+    "2026-12-22": 489
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": [
+    "v0.1.1",
+    "2018-11-03"
+   ]
+  },
+  {
+   "cats": [
+    "硬件验证"
+   ],
+   "tags": [],
+   "created": "2019-10-30",
+   "archived": false,
+   "n": "chipsalliance/Surelog",
+   "g": "硬件验证",
+   "s": 486,
+   "l": "C++",
+   "d": "Mixed HDL (SV-2023, VHDL-2019) Pre-processor, Parser, Elaborator, UHDM Compiler. UHDM C++/Python APIs. Compiles on Linux gcc, Windows msys2-gcc & msvc, OsX",
+   "p": "2026-12-22",
+   "h": {
+    "2026-12-22": 486
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": [
+    "v2.3",
+    "2026-12-16"
+   ]
+  },
+  {
+   "cats": [
+    "体系结构模拟器"
+   ],
+   "tags": [],
+   "created": "2020-06-18",
+   "archived": false,
+   "n": "ESEO-Tech/emulsiV",
+   "g": "体系结构模拟器",
+   "s": 342,
+   "l": "JavaScript",
+   "d": "A visual simulator for teaching computer architecture using the RISC-V instruction set",
+   "p": "2026-12-10",
+   "h": {
+    "2026-12-22": 342
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "体系结构模拟器"
+   ],
+   "tags": [],
+   "created": "2023-05-30",
+   "archived": false,
+   "n": "sarchlab/akita",
+   "g": "体系结构模拟器",
+   "s": 127,
+   "l": "Go",
+   "d": "A flexible, high-performance, user-friendly computer architecture simulator engine",
+   "p": "2026-12-16",
+   "h": {
+    "2026-12-22": 127
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": [
+    "v5.7.3",
+    "2026-12-13"
+   ]
+  },
+  {
+   "cats": [
+    "体系结构模拟器"
+   ],
+   "tags": [],
+   "created": "2018-05-16",
+   "archived": false,
+   "n": "parsa-epfl/qflex",
+   "g": "体系结构模拟器",
+   "s": 57,
+   "l": "Python",
+   "d": "Quick & Flexible Rack-Scale Computer Architecture Simulator",
+   "p": "2026-12-21",
+   "h": {
+    "2026-12-22": 57
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": [
+    "2024.10",
+    "2024-10-04"
+   ]
+  },
+  {
+   "cats": [
+    "AI for Chip"
+   ],
+   "tags": [
+    "LLM for Verilog",
+    "芯片设计 Agent"
+   ],
+   "created": "2026-05-08",
+   "archived": false,
+   "n": "lcapossio/hdldiagZero",
+   "g": "AI for Chip",
+   "s": 38,
+   "l": "Python",
+   "d": "An agent skill that turns an HDL / RTL / SoC architecture description into a clean SVG block diagram",
+   "p": "2026-12-18",
+   "h": {
+    "2026-12-22": 38
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器",
+    "LLM 加速器"
+   ],
+   "created": "2026-02-13",
+   "archived": false,
+   "n": "UCI-CORSA/TeLLMe_FPGA_2026",
+   "g": "NPU",
+   "s": 45,
+   "l": "Python",
+   "d": "TeLLMe: An Efficient End-to-End Ternary LLM Prefill and Decode Accelerator with Table-Lookup Matmul on Edge FPGAs [FPGA2026]",
+   "p": "2026-11-06",
+   "h": {
+    "2026-12-22": 45
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "脉动阵列",
+    "AI 加速器",
+    "LLM 加速器"
+   ],
+   "created": "2026-03-31",
+   "archived": false,
+   "n": "BrendanJamesLynskey/Interview_RTL_LLM_Accelerators",
+   "g": "NPU",
+   "s": 10,
+   "l": "SystemVerilog",
+   "d": "RTL design and verification for LLM hardware accelerators — systolic arrays, attention engines, dataflow architectures, and FPGA/ASIC implementation",
+   "p": "2026-09-25",
+   "h": {
+    "2026-12-22": 10
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器",
+    "LLM 加速器"
+   ],
+   "created": "2026-08-12",
+   "archived": false,
+   "n": "coreyhahn/fable5_llm",
+   "g": "NPU",
+   "s": 8,
+   "l": "Python",
+   "d": "From-scratch LLM inference accelerator on a BCU-1525 FPGA: Qwen3.5-9B decoding at 8.18 tok/s on one board. Custom RTL, custom ISA, bit-exact verification.",
+   "p": "2026-10-02",
+   "h": {
+    "2026-12-22": 8
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器",
+    "LLM 加速器"
+   ],
+   "created": "2026-08-02",
+   "archived": false,
+   "n": "L1mozun/llm-fpga-accelerator",
+   "g": "NPU",
+   "s": 5,
+   "l": "SystemVerilog",
+   "d": "Board-agnostic INT8 quantized multi-head attention accelerator implemented as reusable Vivado IP with AXI4 and AXI4-Lite interfaces.",
+   "p": "2026-09-07",
+   "h": {
+    "2026-12-22": 5
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": [
+    "v1.0.0",
+    "2026-08-02"
+   ]
+  },
+  {
+   "cats": [
+    "NPU"
+   ],
+   "tags": [
+    "AI 加速器",
+    "LLM 加速器"
+   ],
+   "created": "2026-11-10",
+   "archived": false,
+   "n": "meltigator/LLMvsFPGA",
+   "g": "NPU",
+   "s": 1,
+   "l": "Python",
+   "d": "Can a small FPGA accelerator outperform its onboard ARM core on an LLM inference task?",
+   "p": "2026-11-11",
+   "h": {
+    "2026-12-22": 1
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "综合"
+   ],
+   "tags": [],
+   "created": "2026-12-21",
+   "archived": false,
+   "n": "whstudio123/ChipCell",
+   "g": "综合",
+   "s": 730,
+   "l": "C",
+   "d": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+   "p": "2026-12-22",
+   "h": {
+    "2026-12-22": 730
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "综合"
+   ],
+   "tags": [],
+   "created": "2026-12-21",
+   "archived": false,
+   "n": "21ar/open-ui",
+   "g": "综合",
+   "s": 557,
+   "l": "Swift",
+   "d": "",
+   "p": "2026-12-22",
+   "h": {
+    "2026-12-22": 557
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "综合"
+   ],
+   "tags": [],
+   "created": "2026-12-21",
+   "archived": false,
+   "n": "Destroyerterbarn/PClabs",
+   "g": "综合",
+   "s": 254,
+   "l": "Perl",
+   "d": "",
+   "p": "2026-12-22",
+   "h": {
+    "2026-12-22": 254
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": [
+    "v1.0",
+    "2026-12-21"
+   ]
+  },
+  {
+   "cats": [
+    "综合"
+   ],
+   "tags": [],
+   "created": "2026-12-21",
+   "archived": false,
+   "n": "ktiays/UiUi",
+   "g": "综合",
+   "s": 232,
+   "l": "C++",
+   "d": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web",
+   "p": "2026-12-22",
+   "h": {
+    "2026-12-22": 232
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "综合"
+   ],
+   "tags": [],
+   "created": "2026-10-11",
+   "archived": false,
+   "n": "Sam-Hui-dot/mcd-budget-meal",
+   "g": "综合",
+   "s": 999,
+   "l": "HTML",
+   "d": "麦麦预算餐：基于麦当劳 MCP 的真实核价、预算比较与餐品替换 Skill",
+   "p": "2026-10-24",
+   "h": {
+    "2026-12-22": 999
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "综合"
+   ],
+   "tags": [],
+   "created": "2026-12-07",
+   "archived": false,
+   "n": "DominikScholz/walzer",
+   "g": "综合",
+   "s": 998,
+   "l": "TypeScript",
+   "d": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+   "p": "2026-12-11",
+   "h": {
+    "2026-12-22": 998
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "综合"
+   ],
+   "tags": [],
+   "created": "2026-10-16",
+   "archived": false,
+   "n": "datadog-labs/ephyra",
+   "g": "综合",
+   "s": 997,
+   "l": "Rust",
+   "d": "A property-based testing library for the LLM era",
+   "p": "2026-12-17",
+   "h": {
+    "2026-12-22": 997
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": null
+  },
+  {
+   "cats": [
+    "综合"
+   ],
+   "tags": [],
+   "created": "2026-10-14",
+   "archived": false,
+   "n": "whyever77/dafeiyu-astrbot",
+   "g": "综合",
+   "s": 995,
+   "l": "Python",
+   "d": "🐋 大肥鱼 · AstrBot QQ 机器人全家桶：会看会听会说话、有记忆、会主动找你的鲸鱼娘（AstrBot + NapCat + DeepSeek +   阿里云百炼）",
+   "p": "2026-11-10",
+   "h": {
+    "2026-12-22": 995
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": [
+    "v3.2.0",
+    "2026-11-10"
+   ]
+  },
+  {
+   "cats": [
+    "综合"
+   ],
+   "tags": [],
+   "created": "2026-10-06",
+   "archived": false,
+   "n": "D3ATHLY/blackbox",
+   "g": "综合",
+   "s": 994,
+   "l": "Python",
+   "d": "Package installer for PS5",
+   "p": "2026-12-22",
+   "h": {
+    "2026-12-22": 994
+   },
+   "featured": false,
+   "seen": "2026-12-22",
+   "v": [
+    "2.1.7",
+    "2026-12-15"
    ]
   }
  ]
