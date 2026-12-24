@@ -1,5 +1,5 @@
 window.DATA={
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "topics": {
   "CPU": [
    "RISC-V",
@@ -41,13 +41,14 @@ window.DATA={
    "archived": false,
    "n": "OpenXiangShan/XiangShan",
    "g": "CPU",
-   "s": 7491,
+   "s": 7494,
    "l": "Scala",
    "d": "Open-source high-performance RISC-V processor",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 7488,
-    "2026-12-23": 7491
+    "2026-12-23": 7491,
+    "2026-12-24": 7494
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -64,13 +65,14 @@ window.DATA={
    "archived": false,
    "n": "lowRISC/ibex",
    "g": "CPU",
-   "s": 2236,
+   "s": 2238,
    "l": "SystemVerilog",
    "d": "Ibex is a small 32-bit RISC-V CPU core with high-level of verification (previously known as zero-riscy)",
-   "p": "2026-12-21",
+   "p": "2026-12-23",
    "h": {
     "2026-12-22": 2235,
-    "2026-12-23": 2236
+    "2026-12-23": 2236,
+    "2026-12-24": 2238
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -87,13 +89,14 @@ window.DATA={
    "archived": false,
    "n": "openhwfoundation/cva6",
    "g": "CPU",
-   "s": 3262,
+   "s": 3263,
    "l": "Assembly",
    "d": "The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Application class configurations are capable of booting Linux.",
    "p": "2026-12-18",
    "h": {
     "2026-12-22": 3261,
-    "2026-12-23": 3262
+    "2026-12-23": 3262,
+    "2026-12-24": 3263
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -117,7 +120,8 @@ window.DATA={
    "p": "2026-11-24",
    "h": {
     "2026-12-22": 3930,
-    "2026-12-23": 3930
+    "2026-12-23": 3930,
+    "2026-12-24": 3930
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -143,10 +147,11 @@ window.DATA={
    "p": "2026-10-13",
    "h": {
     "2026-12-22": 3322,
-    "2026-12-23": 3322
+    "2026-12-23": 3322,
+    "2026-12-24": 3322
    },
    "featured": true,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -167,7 +172,8 @@ window.DATA={
    "p": "2026-12-13",
    "h": {
     "2026-12-22": 2305,
-    "2026-12-23": 2306
+    "2026-12-23": 2306,
+    "2026-12-24": 2306
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -193,7 +199,8 @@ window.DATA={
    "p": "2026-12-09",
    "h": {
     "2026-12-22": 125,
-    "2026-12-23": 125
+    "2026-12-23": 125,
+    "2026-12-24": 125
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -221,10 +228,11 @@ window.DATA={
    "p": "2026-11-13",
    "h": {
     "2026-12-22": 799,
-    "2026-12-23": 799
+    "2026-12-23": 799,
+    "2026-12-24": 799
    },
    "featured": true,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "2026-04",
     "2026-04-10"
@@ -242,13 +250,14 @@ window.DATA={
    "archived": false,
    "n": "ucb-bar/gemmini",
    "g": "NPU",
-   "s": 1650,
+   "s": 1652,
    "l": "Scala",
    "d": "Berkeley's Spatial Array Generator",
    "p": "2026-12-09",
    "h": {
     "2026-12-22": 1649,
-    "2026-12-23": 1650
+    "2026-12-23": 1650,
+    "2026-12-24": 1652
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -275,7 +284,8 @@ window.DATA={
    "p": "2026-12-22",
    "h": {
     "2026-12-22": 1115,
-    "2026-12-23": 1116
+    "2026-12-23": 1116,
+    "2026-12-24": 1116
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -295,13 +305,14 @@ window.DATA={
    "archived": false,
    "n": "nvdla/hw",
    "g": "NPU",
-   "s": 2369,
+   "s": 2382,
    "l": "Verilog",
    "d": "RTL, Cmodel, and testbench for NVDLA",
    "p": "2022-03-02",
    "h": {
     "2026-12-22": 2231,
-    "2026-12-23": 2369
+    "2026-12-23": 2369,
+    "2026-12-24": 2382
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -318,13 +329,14 @@ window.DATA={
    "archived": false,
    "n": "apache/tvm",
    "g": "NPU",
-   "s": 13975,
+   "s": 13977,
    "l": "Python",
    "d": "Open Machine Learning Compiler Framework",
    "p": "2026-12-22",
    "h": {
     "2026-12-22": 13973,
-    "2026-12-23": 13975
+    "2026-12-23": 13975,
+    "2026-12-24": 13977
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -342,19 +354,20 @@ window.DATA={
    "archived": false,
    "n": "fastmachinelearning/hls4ml",
    "g": "NPU",
-   "s": 2257,
+   "s": 2258,
    "l": "Python",
    "d": "Machine learning on FPGAs using HLS",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 2256,
-    "2026-12-23": 2257
+    "2026-12-23": 2257,
+    "2026-12-24": 2258
    },
    "featured": true,
    "seen": "2026-12-22",
    "v": [
-    "v1.3.1",
-    "2026-11-23"
+    "v1.4.0",
+    "2026-12-23"
    ]
   },
   {
@@ -369,13 +382,14 @@ window.DATA={
    "archived": false,
    "n": "mit-han-lab/llm-awq",
    "g": "NPU",
-   "s": 3688,
+   "s": 3690,
    "l": "Python",
    "d": "[MLSys 2024 Best Paper Award] AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration",
    "p": "2025-07-17",
    "h": {
     "2026-12-22": 3687,
-    "2026-12-23": 3688
+    "2026-12-23": 3688,
+    "2026-12-24": 3690
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -392,13 +406,14 @@ window.DATA={
    "archived": false,
    "n": "microsoft/BitNet",
    "g": "NPU",
-   "s": 42935,
+   "s": 42940,
    "l": "C++",
    "d": "Official inference framework for 1-bit LLMs",
    "p": "2026-07-27",
    "h": {
     "2026-12-22": 42921,
-    "2026-12-23": 42935
+    "2026-12-23": 42935,
+    "2026-12-24": 42940
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -415,13 +430,14 @@ window.DATA={
    "archived": false,
    "n": "llvm/torch-mlir",
    "g": "NPU",
-   "s": 1966,
+   "s": 1967,
    "l": "C++",
    "d": "The Torch-MLIR project aims to provide first class support from the PyTorch ecosystem to the MLIR ecosystem.",
-   "p": "2026-12-17",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 1965,
-    "2026-12-23": 1966
+    "2026-12-23": 1966,
+    "2026-12-24": 1967
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -442,13 +458,14 @@ window.DATA={
    "archived": false,
    "n": "shailja-thakur/AutoChip",
    "g": "AI for Chip",
-   "s": 65,
+   "s": 66,
    "l": "SystemVerilog",
    "d": "",
    "p": "2025-03-10",
    "h": {
     "2026-12-22": 65,
-    "2026-12-23": 65
+    "2026-12-23": 65,
+    "2026-12-24": 66
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -472,7 +489,8 @@ window.DATA={
    "p": "2023-07-12",
    "h": {
     "2026-12-22": 173,
-    "2026-12-23": 173
+    "2026-12-23": 173,
+    "2026-12-24": 173
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -489,13 +507,14 @@ window.DATA={
    "archived": false,
    "n": "limbo018/DREAMPlace",
    "g": "AI for Chip",
-   "s": 1077,
+   "s": 1078,
    "l": "C++",
    "d": "Deep learning toolkit-enabled VLSI placement",
    "p": "2026-11-10",
    "h": {
     "2026-12-22": 1077,
-    "2026-12-23": 1077
+    "2026-12-23": 1077,
+    "2026-12-24": 1078
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -518,7 +537,8 @@ window.DATA={
    "p": "2026-02-11",
    "h": {
     "2026-12-22": 1770,
-    "2026-12-23": 1771
+    "2026-12-23": 1771,
+    "2026-12-24": 1771
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -542,7 +562,8 @@ window.DATA={
    "p": "2025-07-14",
    "h": {
     "2026-12-22": 505,
-    "2026-12-23": 505
+    "2026-12-23": 505,
+    "2026-12-24": 505
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -557,19 +578,20 @@ window.DATA={
    "archived": false,
    "n": "The-OpenROAD-Project/OpenROAD",
    "g": "EDA",
-   "s": 3424,
+   "s": 3430,
    "l": "Verilog",
    "d": "OpenROAD's unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/latest/",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 3423,
-    "2026-12-23": 3424
+    "2026-12-23": 3424,
+    "2026-12-24": 3430
    },
    "featured": true,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
-    "v0.9.0-beta",
-    "2020-07-06"
+    "26Q4-4713-gc17e13f496",
+    "2026-12-23"
    ]
   },
   {
@@ -581,13 +603,14 @@ window.DATA={
    "archived": false,
    "n": "YosysHQ/yosys",
    "g": "EDA",
-   "s": 5003,
+   "s": 5009,
    "l": "C++",
    "d": "Yosys Open SYnthesis Suite",
    "p": "2026-12-23",
    "h": {
     "2026-12-22": 5003,
-    "2026-12-23": 5003
+    "2026-12-23": 5003,
+    "2026-12-24": 5009
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -605,13 +628,14 @@ window.DATA={
    "archived": false,
    "n": "verilator/verilator",
    "g": "EDA",
-   "s": 4209,
+   "s": 4212,
    "l": "SystemVerilog",
    "d": "Verilator open-source SystemVerilog simulator and lint system",
    "p": "2026-12-23",
    "h": {
     "2026-12-22": 4205,
-    "2026-12-23": 4209
+    "2026-12-23": 4209,
+    "2026-12-24": 4212
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -626,16 +650,17 @@ window.DATA={
    "archived": false,
    "n": "cocotb/cocotb",
    "g": "EDA",
-   "s": 2626,
+   "s": 2627,
    "l": "Python",
    "d": "cocotb: Python-based chip (RTL) verification",
    "p": "2026-12-22",
    "h": {
     "2026-12-22": 2628,
-    "2026-12-23": 2626
+    "2026-12-23": 2626,
+    "2026-12-24": 2627
    },
    "featured": true,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v2.1.0",
     "2026-08-30"
@@ -656,7 +681,8 @@ window.DATA={
    "p": "2025-12-02",
    "h": {
     "2026-12-22": 393,
-    "2026-12-23": 393
+    "2026-12-23": 393,
+    "2026-12-24": 393
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -674,13 +700,14 @@ window.DATA={
    "archived": false,
    "n": "huggingface/transformers",
    "g": "AI",
-   "s": 170173,
+   "s": 170182,
    "l": "Python",
    "d": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
    "p": "2026-12-23",
    "h": {
     "2026-12-22": 170123,
-    "2026-12-23": 170173
+    "2026-12-23": 170173,
+    "2026-12-24": 170182
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -698,13 +725,14 @@ window.DATA={
    "archived": false,
    "n": "karpathy/nn-zero-to-hero",
    "g": "AI",
-   "s": 26666,
+   "s": 26687,
    "l": "Jupyter Notebook",
    "d": "Neural Networks: Zero to Hero",
    "p": "2024-08-18",
    "h": {
     "2026-12-22": 26647,
-    "2026-12-23": 26666
+    "2026-12-23": 26666,
+    "2026-12-24": 26687
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -719,19 +747,20 @@ window.DATA={
    "archived": false,
    "n": "ggml-org/llama.cpp",
    "g": "AI",
-   "s": 140297,
+   "s": 140454,
    "l": "C++",
    "d": "LLM inference in C/C++",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 140169,
-    "2026-12-23": 140297
+    "2026-12-23": 140297,
+    "2026-12-24": 140454
    },
    "featured": true,
    "seen": "2026-12-22",
    "v": [
-    "b13642",
-    "2026-12-23"
+    "b13683",
+    "2026-12-24"
    ]
   },
   {
@@ -743,13 +772,14 @@ window.DATA={
    "archived": false,
    "n": "modelcontextprotocol/servers",
    "g": "AI",
-   "s": 93103,
+   "s": 93140,
    "l": "TypeScript",
    "d": "Model Context Protocol Reference Servers",
    "p": "2026-12-21",
    "h": {
     "2026-12-22": 93070,
-    "2026-12-23": 93103
+    "2026-12-23": 93103,
+    "2026-12-24": 93140
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -767,13 +797,14 @@ window.DATA={
    "archived": false,
    "n": "langchain-ai/langgraph",
    "g": "AI",
-   "s": 46670,
+   "s": 46715,
    "l": "Python",
    "d": "Build resilient agents.",
    "p": "2026-12-22",
    "h": {
     "2026-12-22": 46623,
-    "2026-12-23": 46670
+    "2026-12-23": 46670,
+    "2026-12-24": 46715
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -791,13 +822,14 @@ window.DATA={
    "archived": false,
    "n": "zotero/zotero",
    "g": "科研",
-   "s": 16276,
+   "s": 16286,
    "l": "JavaScript",
    "d": "Zotero is a free, easy-to-use tool to help you collect, organize, annotate, cite, and share your research sources.",
-   "p": "2026-12-21",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 16257,
-    "2026-12-23": 16276
+    "2026-12-23": 16276,
+    "2026-12-24": 16286
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -812,13 +844,14 @@ window.DATA={
    "archived": false,
    "n": "jupyterlab/jupyterlab",
    "g": "科研",
-   "s": 15471,
+   "s": 15467,
    "l": "TypeScript",
    "d": "JupyterLab computational environment.",
-   "p": "2026-12-21",
+   "p": "2026-12-23",
    "h": {
     "2026-12-22": 15469,
-    "2026-12-23": 15471
+    "2026-12-23": 15471,
+    "2026-12-24": 15467
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -842,7 +875,8 @@ window.DATA={
    "p": "2026-08-11",
    "h": {
     "2026-12-22": 6,
-    "2026-12-23": 6
+    "2026-12-23": 6,
+    "2026-12-24": 6
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -857,16 +891,17 @@ window.DATA={
    "archived": false,
    "n": "scipy/scipy",
    "g": "科研",
-   "s": 15337,
+   "s": 15339,
    "l": "Python",
    "d": "SciPy library main repository",
-   "p": "2026-12-22",
+   "p": "2026-12-23",
    "h": {
     "2026-12-22": 15333,
-    "2026-12-23": 15337
+    "2026-12-23": 15337,
+    "2026-12-24": 15339
    },
    "featured": true,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v2.0.0rc1",
     "2026-12-20"
@@ -881,13 +916,14 @@ window.DATA={
    "archived": false,
    "n": "pytorch/pytorch",
    "g": "科研",
-   "s": 106272,
+   "s": 106280,
    "l": "Python",
    "d": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 106237,
-    "2026-12-23": 106272
+    "2026-12-23": 106272,
+    "2026-12-24": 106280
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -905,13 +941,14 @@ window.DATA={
    "archived": false,
    "n": "ucb-bar/chipyard",
    "g": "SoC",
-   "s": 2513,
+   "s": 2515,
    "l": "Scala",
    "d": "An Agile RISC-V SoC Design Framework with in-order cores, out-of-order cores, accelerators, and more",
    "p": "2026-12-16",
    "h": {
     "2026-12-22": 2510,
-    "2026-12-23": 2513
+    "2026-12-23": 2513,
+    "2026-12-24": 2515
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -935,7 +972,8 @@ window.DATA={
    "p": "2026-12-13",
    "h": {
     "2026-12-22": 93,
-    "2026-12-23": 93
+    "2026-12-23": 93,
+    "2026-12-24": 93
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -956,7 +994,8 @@ window.DATA={
    "p": "2026-12-21",
    "h": {
     "2026-12-22": 395,
-    "2026-12-23": 395
+    "2026-12-23": 395,
+    "2026-12-24": 395
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -982,7 +1021,8 @@ window.DATA={
    "p": "2026-12-09",
    "h": {
     "2026-12-22": 1782,
-    "2026-12-23": 1782
+    "2026-12-23": 1782,
+    "2026-12-24": 1782
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -1008,7 +1048,8 @@ window.DATA={
    "p": "2025-02-27",
    "h": {
     "2026-12-22": 2200,
-    "2026-12-23": 2200
+    "2026-12-23": 2200,
+    "2026-12-24": 2200
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -1025,13 +1066,14 @@ window.DATA={
    "archived": false,
    "n": "pulp-platform/FlooNoC",
    "g": "SoC",
-   "s": 395,
+   "s": 397,
    "l": "SystemVerilog",
    "d": "A Fast, Low-Overhead On-chip Network",
    "p": "2026-12-01",
    "h": {
     "2026-12-22": 395,
-    "2026-12-23": 395
+    "2026-12-23": 395,
+    "2026-12-24": 397
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -1057,7 +1099,8 @@ window.DATA={
    "p": "2024-06-24",
    "h": {
     "2026-12-22": 495,
-    "2026-12-23": 495
+    "2026-12-23": 495,
+    "2026-12-24": 495
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -1077,13 +1120,14 @@ window.DATA={
    "archived": false,
    "n": "pulp-platform/iDMA",
    "g": "SoC",
-   "s": 266,
+   "s": 267,
    "l": "SystemVerilog",
    "d": "A modular, parametrizable, and highly flexible Data Movement Accelerator (DMA)",
    "p": "2026-12-17",
    "h": {
     "2026-12-22": 266,
-    "2026-12-23": 266
+    "2026-12-23": 266,
+    "2026-12-24": 267
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -1103,13 +1147,14 @@ window.DATA={
    "archived": false,
    "n": "alexforencich/verilog-pcie",
    "g": "SoC",
-   "s": 1698,
+   "s": 1700,
    "l": "Verilog",
    "d": "Verilog PCI express components",
    "p": "2024-04-26",
    "h": {
     "2026-12-22": 1698,
-    "2026-12-23": 1698
+    "2026-12-23": 1698,
+    "2026-12-24": 1700
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -1126,13 +1171,14 @@ window.DATA={
    "archived": false,
    "n": "enjoy-digital/litedram",
    "g": "SoC",
-   "s": 603,
+   "s": 604,
    "l": "Python",
    "d": "Small footprint and configurable DRAM core",
    "p": "2026-12-19",
    "h": {
     "2026-12-22": 603,
-    "2026-12-23": 603
+    "2026-12-23": 603,
+    "2026-12-24": 604
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -1159,7 +1205,8 @@ window.DATA={
    "p": "2026-11-04",
    "h": {
     "2026-12-22": 749,
-    "2026-12-23": 750
+    "2026-12-23": 750,
+    "2026-12-24": 750
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -1174,13 +1221,14 @@ window.DATA={
    "archived": false,
    "n": "YosysHQ/nextpnr",
    "g": "FPGA",
-   "s": 1861,
+   "s": 1862,
    "l": "C++",
    "d": "nextpnr portable FPGA place and route tool",
-   "p": "2026-12-22",
+   "p": "2026-12-23",
    "h": {
     "2026-12-22": 1857,
-    "2026-12-23": 1861
+    "2026-12-23": 1861,
+    "2026-12-24": 1862
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -1198,16 +1246,17 @@ window.DATA={
    "archived": false,
    "n": "enjoy-digital/litex",
    "g": "FPGA",
-   "s": 4264,
+   "s": 4269,
    "l": "Python",
    "d": "Build your hardware, easily!",
    "p": "2026-12-22",
    "h": {
     "2026-12-22": 4264,
-    "2026-12-23": 4264
+    "2026-12-23": 4264,
+    "2026-12-24": 4269
    },
    "featured": true,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "2026.08",
     "2026-09-24"
@@ -1228,7 +1277,8 @@ window.DATA={
    "p": "2023-10-03",
    "h": {
     "2026-12-22": 29,
-    "2026-12-23": 29
+    "2026-12-23": 29,
+    "2026-12-24": 29
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -1243,13 +1293,14 @@ window.DATA={
    "archived": false,
    "n": "vortexgpgpu/vortex",
    "g": "GPU",
-   "s": 2512,
+   "s": 2515,
    "l": "C++",
    "d": "",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 2508,
-    "2026-12-23": 2512
+    "2026-12-23": 2512,
+    "2026-12-24": 2515
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -1273,7 +1324,8 @@ window.DATA={
    "p": "2026-10-03",
    "h": {
     "2026-12-22": 1793,
-    "2026-12-23": 1794
+    "2026-12-23": 1794,
+    "2026-12-24": 1794
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -1297,7 +1349,8 @@ window.DATA={
    "p": "2025-08-18",
    "h": {
     "2026-12-22": 1475,
-    "2026-12-23": 1475
+    "2026-12-23": 1475,
+    "2026-12-24": 1475
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -1321,10 +1374,11 @@ window.DATA={
    "p": "2026-10-31",
    "h": {
     "2026-12-22": 20,
-    "2026-12-23": 20
+    "2026-12-23": 20,
+    "2026-12-24": 20
    },
    "featured": true,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -1342,10 +1396,11 @@ window.DATA={
    "p": "2026-10-15",
    "h": {
     "2026-12-22": 72,
-    "2026-12-23": 72
+    "2026-12-23": 72,
+    "2026-12-24": 72
    },
    "featured": true,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "ae",
     "2024-05-10"
@@ -1360,13 +1415,14 @@ window.DATA={
    "archived": false,
    "n": "chipsalliance/riscv-dv",
    "g": "硬件验证",
-   "s": 1394,
+   "s": 1395,
    "l": "Python",
    "d": "Random instruction generator for RISC-V processor verification",
    "p": "2026-12-18",
    "h": {
     "2026-12-22": 1394,
-    "2026-12-23": 1394
+    "2026-12-23": 1394,
+    "2026-12-24": 1395
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -1387,7 +1443,8 @@ window.DATA={
    "p": "2024-09-03",
    "h": {
     "2026-12-22": 164,
-    "2026-12-23": 165
+    "2026-12-23": 165,
+    "2026-12-24": 165
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -1411,7 +1468,8 @@ window.DATA={
    "p": "2026-12-15",
    "h": {
     "2026-12-22": 580,
-    "2026-12-23": 581
+    "2026-12-23": 581,
+    "2026-12-24": 581
    },
    "featured": true,
    "seen": "2026-12-22",
@@ -1426,16 +1484,17 @@ window.DATA={
    "archived": false,
    "n": "gem5/gem5",
    "g": "体系结构模拟器",
-   "s": 2984,
+   "s": 2985,
    "l": "C++",
    "d": "The official repository for the gem5 computer-system architecture simulator.",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 2985,
-    "2026-12-23": 2984
+    "2026-12-23": 2984,
+    "2026-12-24": 2985
    },
    "featured": true,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v26.0.0.0",
     "2026-10-21"
@@ -1452,16 +1511,17 @@ window.DATA={
    "archived": false,
    "n": "unicorn-engine/unicorn",
    "g": "CPU",
-   "s": 9691,
+   "s": 9695,
    "l": "C",
    "d": "Unicorn CPU emulator framework (ARM, AArch64, M68K, Mips, Sparc, PowerPC, RiscV, S390x, TriCore, X86)",
    "p": "2026-11-10",
    "h": {
     "2026-12-22": 9688,
-    "2026-12-23": 9691
+    "2026-12-23": 9691,
+    "2026-12-24": 9695
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "2.1.4",
     "2025-09-09"
@@ -1484,10 +1544,11 @@ window.DATA={
    "p": "2026-12-10",
    "h": {
     "2026-12-22": 2652,
-    "2026-12-23": 2652
+    "2026-12-23": 2652,
+    "2026-12-24": 2652
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -1501,16 +1562,17 @@ window.DATA={
    "archived": false,
    "n": "riscv-mcu/e203_hbirdv2",
    "g": "CPU",
-   "s": 2016,
+   "s": 2015,
    "l": "Verilog",
    "d": "The Ultra-Low Power RISC-V Core",
    "p": "2026-09-25",
    "h": {
     "2026-12-22": 2016,
-    "2026-12-23": 2016
+    "2026-12-23": 2016,
+    "2026-12-24": 2015
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -1530,10 +1592,11 @@ window.DATA={
    "p": "2026-11-16",
    "h": {
     "2026-12-22": 1347,
-    "2026-12-23": 1347
+    "2026-12-23": 1347,
+    "2026-12-24": 1347
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "cv32e40p_v1.8.3",
     "2024-07-15"
@@ -1556,10 +1619,11 @@ window.DATA={
    "p": "2026-11-24",
    "h": {
     "2026-12-22": 1134,
-    "2026-12-23": 1134
+    "2026-12-23": 1134,
+    "2026-12-24": 1134
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v2.0",
     "2026-01-15"
@@ -1582,10 +1646,11 @@ window.DATA={
    "p": "2026-12-05",
    "h": {
     "2026-12-22": 584,
-    "2026-12-23": 584
+    "2026-12-23": 584,
+    "2026-12-24": 584
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v2.2.0",
     "2021-11-02"
@@ -1608,10 +1673,11 @@ window.DATA={
    "p": "2026-11-17",
    "h": {
     "2026-12-22": 291,
-    "2026-12-23": 291
+    "2026-12-23": 291,
+    "2026-12-24": 291
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v0.6.2",
     "2026-11-17"
@@ -1634,10 +1700,11 @@ window.DATA={
    "p": "2026-12-20",
    "h": {
     "2026-12-22": 208,
-    "2026-12-23": 208
+    "2026-12-23": 208,
+    "2026-12-24": 208
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v4.1",
     "2026-12-19"
@@ -1660,10 +1727,11 @@ window.DATA={
    "p": "2026-11-22",
    "h": {
     "2026-12-22": 187,
-    "2026-12-23": 187
+    "2026-12-23": 187,
+    "2026-12-24": 187
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v0.0.3",
     "2026-11-09"
@@ -1680,16 +1748,17 @@ window.DATA={
    "archived": false,
    "n": "merledu/nucleusrv",
    "g": "CPU",
-   "s": 82,
+   "s": 83,
    "l": "Assembly",
    "d": "NucleusRV (RV32-IMAFC) - A 32-bit 5 staged pipelined risc-v core.",
    "p": "2026-11-05",
    "h": {
     "2026-12-22": 82,
-    "2026-12-23": 82
+    "2026-12-23": 82,
+    "2026-12-24": 83
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -1710,10 +1779,11 @@ window.DATA={
    "p": "2026-12-19",
    "h": {
     "2026-12-22": 73,
-    "2026-12-23": 73
+    "2026-12-23": 73,
+    "2026-12-24": 73
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v3.5-fpga",
     "2026-12-19"
@@ -1736,10 +1806,11 @@ window.DATA={
    "p": "2026-12-17",
    "h": {
     "2026-12-22": 65,
-    "2026-12-23": 65
+    "2026-12-23": 65,
+    "2026-12-24": 65
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v26.10",
     "2026-10-30"
@@ -1760,10 +1831,11 @@ window.DATA={
    "p": "2026-12-16",
    "h": {
     "2026-12-22": 46,
-    "2026-12-23": 46
+    "2026-12-23": 46,
+    "2026-12-24": 46
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "0.0.6.6",
     "2026-12-16"
@@ -1784,10 +1856,11 @@ window.DATA={
    "p": "2026-12-04",
    "h": {
     "2026-12-22": 34,
-    "2026-12-23": 34
+    "2026-12-23": 34,
+    "2026-12-24": 34
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -1804,16 +1877,17 @@ window.DATA={
    "s": 689,
    "l": "Python",
    "d": "Backend.AI is a streamlined, container-based computing cluster platform that hosts popular computing/ML frameworks and diverse programming languages, with pluggable heterogeneous accelerator support including CUDA GPU, ROCm GPU, Gaudi NPU, Google TPU, GraphCore IPU and other NPUs.",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 689,
-    "2026-12-23": 689
+    "2026-12-23": 689,
+    "2026-12-24": 689
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
-    "26.10.2",
-    "2026-12-15"
+    "26.10.3",
+    "2026-12-24"
    ]
   },
   {
@@ -1830,13 +1904,14 @@ window.DATA={
    "s": 435,
    "l": "Python",
    "d": "Allo Accelerator Design and Programming Framework (PLDI'24)",
-   "p": "2026-12-18",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 435,
-    "2026-12-23": 435
+    "2026-12-23": 435,
+    "2026-12-24": 435
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -1851,16 +1926,17 @@ window.DATA={
    "archived": false,
    "n": "Gxj230958/TritonMigrationBench",
    "g": "NPU",
-   "s": 245,
+   "s": 249,
    "l": "Python",
    "d": "A benchmark suite designed to evaluate the portability of production-grade GPU Triton kernels across heterogeneous AI accelerator architectures. It systematically verifies functional correctness and measures performance parity when migrating kernels to a Triton-compatible NPU compiler runtime.",
    "p": "2026-11-29",
    "h": {
     "2026-12-22": 242,
-    "2026-12-23": 245
+    "2026-12-23": 245,
+    "2026-12-24": 249
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -1880,10 +1956,11 @@ window.DATA={
    "p": "2026-09-20",
    "h": {
     "2026-12-22": 134,
-    "2026-12-23": 134
+    "2026-12-23": 134,
+    "2026-12-24": 134
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -1903,10 +1980,11 @@ window.DATA={
    "p": "2026-12-21",
    "h": {
     "2026-12-22": 101,
-    "2026-12-23": 101
+    "2026-12-23": 101,
+    "2026-12-24": 101
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v2.0.0",
     "2026-12-14"
@@ -1929,10 +2007,11 @@ window.DATA={
    "p": "2026-11-27",
    "h": {
     "2026-12-22": 58,
-    "2026-12-23": 58
+    "2026-12-23": 58,
+    "2026-12-24": 58
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v1.0",
     "2024-02-29"
@@ -1955,10 +2034,11 @@ window.DATA={
    "p": "2026-12-19",
    "h": {
     "2026-12-22": 42,
-    "2026-12-23": 42
+    "2026-12-23": 42,
+    "2026-12-24": 42
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -1978,10 +2058,11 @@ window.DATA={
    "p": "2026-12-21",
    "h": {
     "2026-12-22": 38,
-    "2026-12-23": 38
+    "2026-12-23": 38,
+    "2026-12-24": 38
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v0.1.6-main.5",
     "2026-11-09"
@@ -2004,10 +2085,11 @@ window.DATA={
    "p": "2026-12-14",
    "h": {
     "2026-12-22": 25,
-    "2026-12-23": 25
+    "2026-12-23": 25,
+    "2026-12-24": 25
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v2.5.1",
     "2026-12-07"
@@ -2030,10 +2112,11 @@ window.DATA={
    "p": "2026-12-23",
    "h": {
     "2026-12-22": 25,
-    "2026-12-23": 25
+    "2026-12-23": 25,
+    "2026-12-24": 25
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v0.6.0",
     "2026-12-23"
@@ -2057,10 +2140,11 @@ window.DATA={
    "p": "2026-11-11",
    "h": {
     "2026-12-22": 20,
-    "2026-12-23": 20
+    "2026-12-23": 20,
+    "2026-12-24": 20
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "tile-v0.0.1",
     "2026-10-13"
@@ -2083,10 +2167,11 @@ window.DATA={
    "p": "2026-10-21",
    "h": {
     "2026-12-22": 15,
-    "2026-12-23": 15
+    "2026-12-23": 15,
+    "2026-12-24": 15
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -2106,10 +2191,11 @@ window.DATA={
    "p": "2026-10-28",
    "h": {
     "2026-12-22": 15,
-    "2026-12-23": 15
+    "2026-12-23": 15,
+    "2026-12-24": 15
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -2127,13 +2213,14 @@ window.DATA={
    "s": 11,
    "l": "C++",
    "d": "Graph-mode INT8 NPU accelerator for AMD ZYNQ&MPSOC with ANF-ISA v1 & native C++17/Go compiler. 面向ZYNQ与MPSOC的图模式 INT8 神经网络加速器与原生编译工具链。",
-   "p": "2026-12-21",
+   "p": "2026-12-23",
    "h": {
     "2026-12-22": 9,
-    "2026-12-23": 11
+    "2026-12-23": 11,
+    "2026-12-24": 11
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v1.0.0_on_publish",
     "2026-12-21"
@@ -2156,10 +2243,11 @@ window.DATA={
    "p": "2026-12-15",
    "h": {
     "2026-12-22": 8,
-    "2026-12-23": 8
+    "2026-12-23": 8,
+    "2026-12-24": 8
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -2175,16 +2263,17 @@ window.DATA={
    "archived": false,
    "n": "bjwanneng/veriflow-cc",
    "g": "AI for Chip",
-   "s": 56,
+   "s": 57,
    "l": "Python",
    "d": "VeriFlow-CC: A Claude Code-driven RTL design pipeline. Automates Chip-on-Chat from architecture to synthesis (iVerilog/Yosys) using a stateful, zero-dependency LLM orchestration skill. Features sub-agent nesting for code gen and behavioral-driven verification.",
    "p": "2026-10-05",
    "h": {
     "2026-12-22": 56,
-    "2026-12-23": 56
+    "2026-12-23": 56,
+    "2026-12-24": 57
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -2203,13 +2292,14 @@ window.DATA={
    "s": 36,
    "l": "Python",
    "d": "Open-source Agentic Development Environment (ADE) for RTL design and verification",
-   "p": "2026-12-22",
+   "p": "2026-12-23",
    "h": {
     "2026-12-22": 36,
-    "2026-12-23": 36
+    "2026-12-23": 36,
+    "2026-12-24": 36
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v0.6.0",
     "2026-12-18"
@@ -2232,10 +2322,11 @@ window.DATA={
    "p": "2026-11-01",
    "h": {
     "2026-12-22": 31,
-    "2026-12-23": 31
+    "2026-12-23": 31,
+    "2026-12-24": 31
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -2250,19 +2341,20 @@ window.DATA={
    "archived": false,
    "n": "Abdelhayali/CircuitPilot",
    "g": "AI for Chip",
-   "s": 20,
+   "s": 19,
    "l": "JavaScript",
    "d": "AI-assisted electronics design: schematic, PCB layout and routing, 3D enclosures and fabrication exports, plus ChipPilot (beta) for chip design: analog blocks and Verilog to a full chip GDS. Works with cloud and local models, Codex and Claude.",
    "p": "2026-12-23",
    "h": {
     "2026-12-22": 20,
-    "2026-12-23": 20
+    "2026-12-23": 20,
+    "2026-12-24": 19
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
-    "v2026.12.23.1",
-    "2026-12-22"
+    "v2026.12.23.4",
+    "2026-12-23"
    ]
   },
   {
@@ -2285,10 +2377,11 @@ window.DATA={
    "p": "2026-12-18",
    "h": {
     "2026-12-22": 10,
-    "2026-12-23": 10
+    "2026-12-23": 10,
+    "2026-12-24": 10
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v0.6.1",
     "2026-11-24"
@@ -2311,10 +2404,11 @@ window.DATA={
    "p": "2026-10-27",
    "h": {
     "2026-12-22": 5,
-    "2026-12-23": 5
+    "2026-12-23": 5,
+    "2026-12-24": 5
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -2335,10 +2429,11 @@ window.DATA={
    "p": "2026-10-29",
    "h": {
     "2026-12-22": 5,
-    "2026-12-23": 5
+    "2026-12-23": 5,
+    "2026-12-24": 5
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v1.0.0",
     "2026-08-05"
@@ -2359,13 +2454,14 @@ window.DATA={
    "s": 4,
    "l": "Python",
    "d": "Autonomous LLM agent for hardware design — natural language to GDSII via Verilog generation, simulation, and OpenROAD synthesis",
-   "p": "2026-12-20",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 4,
-    "2026-12-23": 4
+    "2026-12-23": 4,
+    "2026-12-24": 4
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v0.2.0",
     "2026-08-21"
@@ -2388,10 +2484,11 @@ window.DATA={
    "p": "2026-09-12",
    "h": {
     "2026-12-22": 4,
-    "2026-12-23": 4
+    "2026-12-23": 4,
+    "2026-12-24": 4
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -2409,10 +2506,11 @@ window.DATA={
    "p": "2026-10-21",
    "h": {
     "2026-12-22": 4,
-    "2026-12-23": 4
+    "2026-12-23": 4,
+    "2026-12-24": 4
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v1.0.0",
     "2026-08-27"
@@ -2435,10 +2533,11 @@ window.DATA={
    "p": "2026-12-21",
    "h": {
     "2026-12-22": 3,
-    "2026-12-23": 3
+    "2026-12-23": 3,
+    "2026-12-24": 3
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -2459,10 +2558,11 @@ window.DATA={
    "p": "2026-08-31",
    "h": {
     "2026-12-22": 3,
-    "2026-12-23": 3
+    "2026-12-23": 3,
+    "2026-12-24": 3
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -2482,10 +2582,11 @@ window.DATA={
    "p": "2026-10-01",
    "h": {
     "2026-12-22": 3,
-    "2026-12-23": 3
+    "2026-12-23": 3,
+    "2026-12-24": 3
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -2503,10 +2604,11 @@ window.DATA={
    "p": "2026-12-20",
    "h": {
     "2026-12-22": 3,
-    "2026-12-23": 3
+    "2026-12-23": 3,
+    "2026-12-24": 3
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v1.0.0",
     "2026-12-20"
@@ -2530,10 +2632,11 @@ window.DATA={
    "p": "2026-11-28",
    "h": {
     "2026-12-22": 3,
-    "2026-12-23": 3
+    "2026-12-23": 3,
+    "2026-12-24": 3
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -2548,13 +2651,14 @@ window.DATA={
    "s": 1497,
    "l": "Python",
    "d": "Package manager and build abstraction tool for FPGA/ASIC development",
-   "p": "2026-12-21",
+   "p": "2026-12-23",
    "h": {
     "2026-12-22": 1497,
-    "2026-12-23": 1497
+    "2026-12-23": 1497,
+    "2026-12-24": 1497
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "2.4.7",
     "2026-09-08"
@@ -2572,13 +2676,14 @@ window.DATA={
    "s": 1292,
    "l": "C++",
    "d": "Verilog to Routing -- Open Source CAD Flow for FPGA Research",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 1291,
-    "2026-12-23": 1292
+    "2026-12-23": 1292,
+    "2026-12-24": 1292
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v9.0.0",
     "2025-01-21"
@@ -2593,16 +2698,17 @@ window.DATA={
    "archived": false,
    "n": "siliconcompiler/siliconcompiler",
    "g": "EDA",
-   "s": 1251,
+   "s": 1252,
    "l": "Python",
    "d": "Modular hardware build system",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 1250,
-    "2026-12-23": 1251
+    "2026-12-23": 1251,
+    "2026-12-24": 1252
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v0.39.2",
     "2026-12-17"
@@ -2617,16 +2723,17 @@ window.DATA={
    "archived": false,
    "n": "The-OpenROAD-Project/OpenROAD-flow-scripts",
    "g": "EDA",
-   "s": 863,
+   "s": 864,
    "l": "Verilog",
    "d": "OpenROAD's scripts implementing an RTL-to-GDS Flow. Documentation at https://openroad-flow-scripts.readthedocs.io/en/latest/",
    "p": "2026-12-23",
    "h": {
     "2026-12-22": 863,
-    "2026-12-23": 863
+    "2026-12-23": 863,
+    "2026-12-24": 864
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -2644,10 +2751,11 @@ window.DATA={
    "p": "2026-11-26",
    "h": {
     "2026-12-22": 812,
-    "2026-12-23": 812
+    "2026-12-23": 812,
+    "2026-12-24": 812
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v0.6.7",
     "2026-04-20"
@@ -2662,16 +2770,17 @@ window.DATA={
    "archived": false,
    "n": "rggen/rggen",
    "g": "EDA",
-   "s": 481,
+   "s": 482,
    "l": "Ruby",
    "d": "Code generation tool for control and status registers",
    "p": "2026-09-11",
    "h": {
     "2026-12-22": 481,
-    "2026-12-23": 481
+    "2026-12-23": 481,
+    "2026-12-24": 482
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v0.36.1",
     "2026-04-19"
@@ -2686,16 +2795,17 @@ window.DATA={
    "archived": false,
    "n": "Eriemon/verilog-generator",
    "g": "EDA",
-   "s": 395,
+   "s": 396,
    "l": "Python",
    "d": "Agent skill for Verilog-2001 RTL generation and FPGA design workflows.",
    "p": "2026-12-06",
    "h": {
     "2026-12-22": 392,
-    "2026-12-23": 395
+    "2026-12-23": 395,
+    "2026-12-24": 396
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v3.7.0",
     "2026-12-06"
@@ -2716,10 +2826,11 @@ window.DATA={
    "p": "2026-10-26",
    "h": {
     "2026-12-22": 232,
-    "2026-12-23": 232
+    "2026-12-23": 232,
+    "2026-12-24": 232
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v1.5.0",
     "2025-10-03"
@@ -2740,10 +2851,11 @@ window.DATA={
    "p": "2026-12-15",
    "h": {
     "2026-12-22": 215,
-    "2026-12-23": 215
+    "2026-12-23": 215,
+    "2026-12-24": 215
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "0.10.0",
     "2026-12-15"
@@ -2764,10 +2876,11 @@ window.DATA={
    "p": "2026-09-22",
    "h": {
     "2026-12-22": 191,
-    "2026-12-23": 191
+    "2026-12-23": 191,
+    "2026-12-24": 191
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v0.8.8",
     "2026-05-31"
@@ -2788,10 +2901,11 @@ window.DATA={
    "p": "2026-11-16",
    "h": {
     "2026-12-22": 189,
-    "2026-12-23": 189
+    "2026-12-23": 189,
+    "2026-12-24": 189
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v1.1.1",
     "2026-11-16"
@@ -2806,19 +2920,20 @@ window.DATA={
    "archived": false,
    "n": "mapleleavessssssss-wq/vivado-mcp",
    "g": "EDA",
-   "s": 186,
+   "s": 187,
    "l": "Python",
-   "d": "Vivado MCP server — 让 Claude Code / Cursor / Codex 驱动本地 FPGA 全流程。30 个精选工具、8 个证据驱动 Prompt、doctor 环境自检、GUI/Tcl/attach 会话，以及时序和 CRITICAL WARNING 中文诊断。",
-   "p": "2026-11-02",
+   "d": "Vivado MCP server — 让 Claude Code / Cursor / Codex 驱动本地 FPGA 全流程。32 个精选工具、11 个证据驱动 Prompt、doctor 环境自检、GUI/Tcl/attach 会话，以及时序和 CRITICAL WARNING 中文诊断。",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 186,
-    "2026-12-23": 186
+    "2026-12-23": 186,
+    "2026-12-24": 187
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
-    "v0.3.26",
-    "2026-09-22"
+    "v0.3.29",
+    "2026-12-24"
    ]
   },
   {
@@ -2833,13 +2948,14 @@ window.DATA={
    "s": 174,
    "l": "Verilog",
    "d": "Open-source EDA framework for RTL elaboration, netlist analysis, and transformation, with C++ and Python APIs",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 174,
-    "2026-12-23": 174
+    "2026-12-23": 174,
+    "2026-12-24": 174
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -2857,10 +2973,11 @@ window.DATA={
    "p": "2026-12-01",
    "h": {
     "2026-12-22": 161,
-    "2026-12-23": 161
+    "2026-12-23": 161,
+    "2026-12-24": 161
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v0.9.2",
     "2023-01-22"
@@ -2875,16 +2992,17 @@ window.DATA={
    "archived": false,
    "n": "affaan-m/ECC",
    "g": "AI",
-   "s": 327021,
+   "s": 327572,
    "l": "JavaScript",
    "d": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-   "p": "2026-12-22",
+   "p": "2026-12-23",
    "h": {
     "2026-12-22": 326442,
-    "2026-12-23": 327021
+    "2026-12-23": 327021,
+    "2026-12-24": 327572
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v2.2.3",
     "2026-10-01"
@@ -2899,19 +3017,20 @@ window.DATA={
    "archived": false,
    "n": "deepseek-ai/deepseek-harness",
    "g": "AI",
-   "s": 298940,
+   "s": 299464,
    "l": "TypeScript",
    "d": "DeepSeek Harness: Everything is a Plugin.",
-   "p": "2026-12-17",
+   "p": "2026-12-23",
    "h": {
     "2026-12-22": 298504,
-    "2026-12-23": 298940
+    "2026-12-23": 298940,
+    "2026-12-24": 299464
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
-    "dsh-v0.3.0-rc.4",
-    "2026-12-17"
+    "dsh-v0.4.0-alpha.1",
+    "2026-12-23"
    ]
   },
   {
@@ -2923,19 +3042,20 @@ window.DATA={
    "archived": false,
    "n": "NousResearch/hermes-agent",
    "g": "AI",
-   "s": 275563,
+   "s": 275816,
    "l": "Python",
    "d": "The agent that grows with you",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 275300,
-    "2026-12-23": 275563
+    "2026-12-23": 275563,
+    "2026-12-24": 275816
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
-    "canary.20261222T064612Z-v1.0.8",
-    "2026-12-22"
+    "v1.1.0",
+    "2026-12-23"
    ]
   },
   {
@@ -2947,16 +3067,17 @@ window.DATA={
    "archived": false,
    "n": "firecrawl/firecrawl",
    "g": "AI",
-   "s": 223203,
+   "s": 223531,
    "l": "TypeScript",
    "d": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-   "p": "2026-12-22",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 222834,
-    "2026-12-23": 223203
+    "2026-12-23": 223203,
+    "2026-12-24": 223531
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v2.11.0",
     "2026-06-19"
@@ -2971,16 +3092,17 @@ window.DATA={
    "archived": false,
    "n": "DietrichGebert/ponytail",
    "g": "AI",
-   "s": 218447,
+   "s": 218977,
    "l": "JavaScript",
    "d": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
    "p": "2026-12-14",
    "h": {
     "2026-12-22": 217914,
-    "2026-12-23": 218447
+    "2026-12-23": 218447,
+    "2026-12-24": 218977
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v5.4.0",
     "2026-12-12"
@@ -2995,18 +3117,19 @@ window.DATA={
    "archived": false,
    "n": "stablyai/orca",
    "g": "AI",
-   "s": 205769,
+   "s": 208713,
    "l": "TypeScript",
    "d": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 203075,
-    "2026-12-23": 205769
+    "2026-12-23": 205769,
+    "2026-12-24": 208713
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
-    "v1.4.320",
+    "v1.4.321",
     "2026-12-23"
    ]
   },
@@ -3019,19 +3142,20 @@ window.DATA={
    "archived": false,
    "n": "Significant-Gravitas/AutoGPT",
    "g": "AI",
-   "s": 188681,
+   "s": 188701,
    "l": "Python",
    "d": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 188668,
-    "2026-12-23": 188681
+    "2026-12-23": 188681,
+    "2026-12-24": 188701
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
-    "autogpt-platform-beta-v0.12.9",
-    "2026-12-23"
+    "autogpt-platform-beta-v0.12.14",
+    "2026-12-24"
    ]
   },
   {
@@ -3043,19 +3167,20 @@ window.DATA={
    "archived": false,
    "n": "Graphify-Labs/graphify",
    "g": "AI",
-   "s": 164114,
+   "s": 164435,
    "l": "Python",
    "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-   "p": "2026-12-20",
+   "p": "2026-12-23",
    "h": {
     "2026-12-22": 163698,
-    "2026-12-23": 164114
+    "2026-12-23": 164114,
+    "2026-12-24": 164435
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
-    "v0.9.132",
-    "2026-12-20"
+    "v0.9.133",
+    "2026-12-23"
    ]
   },
   {
@@ -3067,16 +3192,17 @@ window.DATA={
    "archived": false,
    "n": "langchain-ai/langchain",
    "g": "AI",
-   "s": 151114,
+   "s": 151134,
    "l": "Python",
    "d": "The agent engineering platform.",
-   "p": "2026-12-22",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 151069,
-    "2026-12-23": 151114
+    "2026-12-23": 151114,
+    "2026-12-24": 151134
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "langchain-anthropic==1.9.3",
     "2026-12-22"
@@ -3091,19 +3217,20 @@ window.DATA={
    "archived": false,
    "n": "garrytan/gstack",
    "g": "AI",
-   "s": 145462,
+   "s": 145583,
    "l": "TypeScript",
    "d": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 145328,
-    "2026-12-23": 145462
+    "2026-12-23": 145462,
+    "2026-12-24": 145583
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
-    "v1.113.3.0",
-    "2026-12-22"
+    "v1.114.0.0",
+    "2026-12-23"
    ]
   },
   {
@@ -3115,16 +3242,17 @@ window.DATA={
    "archived": false,
    "n": "Leonxlnx/taste-skill",
    "g": "AI",
-   "s": 132564,
+   "s": 133020,
    "l": "JavaScript",
    "d": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 132173,
-    "2026-12-23": 132564
+    "2026-12-23": 132564,
+    "2026-12-24": 133020
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v2.6.0",
     "2026-12-17"
@@ -3139,43 +3267,20 @@ window.DATA={
    "archived": false,
    "n": "browser-use/browser-use",
    "g": "AI",
-   "s": 124149,
+   "s": 124232,
    "l": "Python",
    "d": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
    "p": "2026-12-21",
    "h": {
     "2026-12-22": 124082,
-    "2026-12-23": 124149
+    "2026-12-23": 124149,
+    "2026-12-24": 124232
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "1.0.12",
     "2026-12-08"
-   ]
-  },
-  {
-   "cats": [
-    "AI"
-   ],
-   "tags": [],
-   "created": "2025-08-31",
-   "archived": false,
-   "n": "thedotmack/claude-mem",
-   "g": "AI",
-   "s": 123887,
-   "l": "TypeScript",
-   "d": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-   "p": "2026-12-23",
-   "h": {
-    "2026-12-22": 123770,
-    "2026-12-23": 123887
-   },
-   "featured": false,
-   "seen": "2026-12-23",
-   "v": [
-    "v17.19.0",
-    "2026-12-23"
    ]
   },
   {
@@ -3187,19 +3292,45 @@ window.DATA={
    "archived": false,
    "n": "paperclipai/paperclip",
    "g": "AI",
-   "s": 123804,
+   "s": 124012,
    "l": "TypeScript",
    "d": "The open-source app everyone uses to manage agents at work",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 123606,
-    "2026-12-23": 123804
+    "2026-12-23": 123804,
+    "2026-12-24": 124012
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v2026.1221.0",
     "2026-12-22"
+   ]
+  },
+  {
+   "cats": [
+    "AI"
+   ],
+   "tags": [],
+   "created": "2025-08-31",
+   "archived": false,
+   "n": "thedotmack/claude-mem",
+   "g": "AI",
+   "s": 123989,
+   "l": "TypeScript",
+   "d": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+   "p": "2026-12-24",
+   "h": {
+    "2026-12-22": 123770,
+    "2026-12-23": 123887,
+    "2026-12-24": 123989
+   },
+   "featured": false,
+   "seen": "2026-12-24",
+   "v": [
+    "v17.20.1",
+    "2026-12-23"
    ]
   },
   {
@@ -3211,16 +3342,17 @@ window.DATA={
    "archived": false,
    "n": "tt-a1i/archify",
    "g": "AI",
-   "s": 113470,
+   "s": 113751,
    "l": "JavaScript",
    "d": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
    "p": "2026-12-23",
    "h": {
     "2026-12-22": 113105,
-    "2026-12-23": 113470
+    "2026-12-23": 113470,
+    "2026-12-24": 113751
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v3.4.0",
     "2026-12-18"
@@ -3235,16 +3367,17 @@ window.DATA={
    "archived": false,
    "n": "K-Dense-AI/scientific-agent-skills",
    "g": "科研",
-   "s": 61425,
+   "s": 61556,
    "l": "Python",
    "d": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
    "p": "2026-12-21",
    "h": {
     "2026-12-22": 61300,
-    "2026-12-23": 61425
+    "2026-12-23": 61425,
+    "2026-12-24": 61556
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v2.72.0",
     "2026-10-01"
@@ -3259,16 +3392,17 @@ window.DATA={
    "archived": false,
    "n": "tracel-ai/burn",
    "g": "科研",
-   "s": 16508,
+   "s": 16506,
    "l": "Rust",
    "d": "Burn is a next generation tensor library and Deep Learning Framework that doesn't compromise on flexibility, efficiency and portability.",
-   "p": "2026-12-22",
+   "p": "2026-12-23",
    "h": {
     "2026-12-22": 16505,
-    "2026-12-23": 16508
+    "2026-12-23": 16508,
+    "2026-12-24": 16506
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v0.23.0-pre.4",
     "2026-12-21"
@@ -3289,10 +3423,11 @@ window.DATA={
    "p": "2026-12-22",
    "h": {
     "2026-12-22": 8463,
-    "2026-12-23": 8464
+    "2026-12-23": 8464,
+    "2026-12-24": 8464
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v0.18.0",
     "2026-12-18"
@@ -3307,16 +3442,17 @@ window.DATA={
    "archived": false,
    "n": "stdlib-js/stdlib",
    "g": "科研",
-   "s": 6063,
+   "s": 6065,
    "l": "JavaScript",
    "d": "✨ The fundamental numerical library for JavaScript and TypeScript. ✨                    ⭐️ Star to support our work!",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 6060,
-    "2026-12-23": 6063
+    "2026-12-23": 6063,
+    "2026-12-24": 6065
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v0.4.1",
     "2026-06-06"
@@ -3331,16 +3467,17 @@ window.DATA={
    "archived": false,
    "n": "mlpack/mlpack",
    "g": "科研",
-   "s": 5747,
+   "s": 5746,
    "l": "C++",
    "d": "mlpack: a fast, header-only C++ machine learning library",
-   "p": "2026-12-22",
+   "p": "2026-12-23",
    "h": {
     "2026-12-22": 5748,
-    "2026-12-23": 5747
+    "2026-12-23": 5747,
+    "2026-12-24": 5746
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "4.9.0",
     "2026-12-21"
@@ -3355,16 +3492,17 @@ window.DATA={
    "archived": false,
    "n": "ProjectPhysX/FluidX3D",
    "g": "科研",
-   "s": 5430,
+   "s": 5433,
    "l": "C++",
    "d": "The fastest and most memory efficient lattice Boltzmann CFD software, running on all GPUs and CPUs via OpenCL. Free for non-commercial use.",
    "p": "2026-12-21",
    "h": {
     "2026-12-22": 5426,
-    "2026-12-23": 5430
+    "2026-12-23": 5430,
+    "2026-12-24": 5433
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v3.9",
     "2026-11-15"
@@ -3382,13 +3520,14 @@ window.DATA={
    "s": 5196,
    "l": "Python",
    "d": "A flexible package manager that supports multiple versions, configurations, platforms, and compilers.",
-   "p": "2026-12-22",
+   "p": "2026-12-23",
    "h": {
     "2026-12-22": 5196,
-    "2026-12-23": 5196
+    "2026-12-23": 5196,
+    "2026-12-24": 5196
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v1.0.5",
     "2026-12-17"
@@ -3403,16 +3542,17 @@ window.DATA={
    "archived": false,
    "n": "arrayfire/arrayfire",
    "g": "科研",
-   "s": 4921,
+   "s": 4920,
    "l": "C++",
    "d": "ArrayFire: a general purpose GPU library.",
    "p": "2026-12-09",
    "h": {
     "2026-12-22": 4921,
-    "2026-12-23": 4921
+    "2026-12-23": 4921,
+    "2026-12-24": 4920
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v3.10.1",
     "2026-11-11"
@@ -3433,10 +3573,11 @@ window.DATA={
    "p": "2026-12-22",
    "h": {
     "2026-12-22": 4792,
-    "2026-12-23": 4793
+    "2026-12-23": 4793,
+    "2026-12-24": 4793
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "0.9.0",
     "2026-11-23"
@@ -3451,16 +3592,17 @@ window.DATA={
    "archived": false,
    "n": "synthetic-sciences/openscience",
    "g": "科研",
-   "s": 4507,
+   "s": 4510,
    "l": "TypeScript",
    "d": "The open-source AI workbench for scientific research",
    "p": "2026-12-23",
    "h": {
     "2026-12-22": 4502,
-    "2026-12-23": 4507
+    "2026-12-23": 4507,
+    "2026-12-24": 4510
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v2.0.156",
     "2026-12-16"
@@ -3481,37 +3623,14 @@ window.DATA={
    "p": "2026-10-27",
    "h": {
     "2026-12-22": 4360,
-    "2026-12-23": 4360
+    "2026-12-23": 4360,
+    "2026-12-24": 4360
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "0.17.2",
     "2026-01-10"
-   ]
-  },
-  {
-   "cats": [
-    "科研"
-   ],
-   "tags": [],
-   "created": "2026-07-03",
-   "archived": false,
-   "n": "aipoch/open-science",
-   "g": "科研",
-   "s": 4146,
-   "l": "TypeScript",
-   "d": "The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python/R execution and traceable artifacts for reproducible research on macOS, Windows and Linux.",
-   "p": "2026-12-23",
-   "h": {
-    "2026-12-22": 4116,
-    "2026-12-23": 4146
-   },
-   "featured": false,
-   "seen": "2026-12-23",
-   "v": [
-    "v1.4.7",
-    "2026-12-22"
    ]
   },
   {
@@ -3529,13 +3648,39 @@ window.DATA={
    "p": "2026-11-21",
    "h": {
     "2026-12-22": 3977,
-    "2026-12-23": 3977
+    "2026-12-23": 3977,
+    "2026-12-24": 3977
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "Version_2.18.0",
     "2026-11-21"
+   ]
+  },
+  {
+   "cats": [
+    "科研"
+   ],
+   "tags": [],
+   "created": "2026-07-03",
+   "archived": false,
+   "n": "aipoch/open-science",
+   "g": "科研",
+   "s": 3866,
+   "l": "TypeScript",
+   "d": "The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python/R execution and traceable artifacts for reproducible research on macOS, Windows and Linux.",
+   "p": "2026-12-24",
+   "h": {
+    "2026-12-22": 4116,
+    "2026-12-23": 4146,
+    "2026-12-24": 3866
+   },
+   "featured": false,
+   "seen": "2026-12-24",
+   "v": [
+    "v1.4.7",
+    "2026-12-22"
    ]
   },
   {
@@ -3547,15 +3692,16 @@ window.DATA={
    "archived": false,
    "n": "BOINC/boinc",
    "g": "科研",
-   "s": 2550,
+   "s": 2552,
    "l": "C++",
    "d": "Open-source software for volunteer computing and grid computing.",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
-    "2026-12-23": 2550
+    "2026-12-23": 2550,
+    "2026-12-24": 2552
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "dockerwrapper/25",
     "2026-12-06"
@@ -3573,16 +3719,17 @@ window.DATA={
    "s": 2338,
    "l": "VHDL",
    "d": "🖥️ A small, customizable and extensible MCU-class 32-bit RISC-V soft-core CPU and microcontroller-like SoC written in platform-independent VHDL.",
-   "p": "2026-12-22",
+   "p": "2026-12-23",
    "h": {
     "2026-12-22": 2337,
-    "2026-12-23": 2338
+    "2026-12-23": 2338,
+    "2026-12-24": 2338
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
-    "v1.13.9",
-    "2026-12-06"
+    "v1.14.0",
+    "2026-12-23"
    ]
   },
   {
@@ -3594,16 +3741,17 @@ window.DATA={
    "archived": false,
    "n": "openwall/john",
    "g": "FPGA",
-   "s": 14070,
+   "s": 14076,
    "l": "C",
    "d": "John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs",
-   "p": "2026-12-22",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 14066,
-    "2026-12-23": 14070
+    "2026-12-23": 14070,
+    "2026-12-24": 14076
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -3615,16 +3763,17 @@ window.DATA={
    "archived": false,
    "n": "logisim-evolution/logisim-evolution",
    "g": "FPGA",
-   "s": 8065,
+   "s": 8068,
    "l": "Java",
    "d": "Digital logic design tool and simulator",
    "p": "2026-12-22",
    "h": {
     "2026-12-22": 8059,
-    "2026-12-23": 8065
+    "2026-12-23": 8065,
+    "2026-12-24": 8068
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v5.1.0",
     "2026-11-26"
@@ -3639,16 +3788,17 @@ window.DATA={
    "archived": false,
    "n": "open-sdr/openwifi",
    "g": "FPGA",
-   "s": 4915,
+   "s": 4918,
    "l": "C",
    "d": "open-source IEEE 802.11 WiFi baseband FPGA (chip) design: driver, software",
    "p": "2026-11-16",
    "h": {
     "2026-12-22": 4916,
-    "2026-12-23": 4915
+    "2026-12-23": 4915,
+    "2026-12-24": 4918
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v1.5.0",
     "2025-08-06"
@@ -3663,16 +3813,17 @@ window.DATA={
    "archived": false,
    "n": "google-deepmind/mujoco_warp",
    "g": "GPU",
-   "s": 1733,
+   "s": 1737,
    "l": "Python",
    "d": "GPU-optimized version of the MuJoCo physics simulator, designed for NVIDIA hardware.",
    "p": "2026-12-23",
    "h": {
     "2026-12-22": 1728,
-    "2026-12-23": 1733
+    "2026-12-23": 1733,
+    "2026-12-24": 1737
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v4.2.0",
     "2026-12-16"
@@ -3693,10 +3844,11 @@ window.DATA={
    "p": "2026-12-23",
    "h": {
     "2026-12-22": 862,
-    "2026-12-23": 862
+    "2026-12-23": 862,
+    "2026-12-24": 862
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v1.13.0",
     "2026-12-15"
@@ -3711,16 +3863,17 @@ window.DATA={
    "archived": false,
    "n": "x86sim/x86sim",
    "g": "GPU",
-   "s": 788,
+   "s": 807,
    "l": "Rust",
    "d": "Run Apple's iOS Simulator on a regular Linux PC, no Mac required. Boots the real iOS 27 simulator by translating it on the fly, with graphics on your GPU.",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 779,
-    "2026-12-23": 788
+    "2026-12-23": 788,
+    "2026-12-24": 807
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v0.19.1",
     "2026-12-23"
@@ -3735,19 +3888,20 @@ window.DATA={
    "archived": false,
    "n": "Developing-Gamer/agent-sim",
    "g": "GPU",
-   "s": 738,
+   "s": 741,
    "l": "Rust",
    "d": "MacOS & iOS simulators for AI agents, on Linux VMs (No GPU).",
    "p": "2026-12-23",
    "h": {
     "2026-12-22": 736,
-    "2026-12-23": 738
+    "2026-12-23": 738,
+    "2026-12-24": 741
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
-    "v0.3.1",
-    "2026-12-13"
+    "v0.4.0",
+    "2026-12-23"
    ]
   },
   {
@@ -3759,16 +3913,17 @@ window.DATA={
    "archived": false,
    "n": "Qiskit/qiskit-aer",
    "g": "GPU",
-   "s": 728,
+   "s": 729,
    "l": "C++",
    "d": "Aer is a high performance simulator for quantum circuits that includes noise models",
    "p": "2026-11-24",
    "h": {
     "2026-12-22": 728,
-    "2026-12-23": 728
+    "2026-12-23": 728,
+    "2026-12-24": 729
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "0.18.4",
     "2026-11-17"
@@ -3783,16 +3938,17 @@ window.DATA={
    "archived": false,
    "n": "amoslee2026/Babel",
    "g": "Chiplet",
-   "s": 54,
+   "s": 55,
    "l": "Verilog",
    "d": "AI-native Chiplet design flow based on open-source EDA toolchain",
    "p": "2026-10-29",
    "h": {
     "2026-12-22": 54,
-    "2026-12-23": 54
+    "2026-12-23": 54,
+    "2026-12-24": 55
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -3810,10 +3966,11 @@ window.DATA={
    "p": "2026-12-21",
    "h": {
     "2026-12-22": 36,
-    "2026-12-23": 37
+    "2026-12-23": 37,
+    "2026-12-24": 37
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "ChipletRing-1.8.10-android",
     "2026-12-11"
@@ -3834,10 +3991,11 @@ window.DATA={
    "p": "2026-12-11",
    "h": {
     "2026-12-22": 22,
-    "2026-12-23": 22
+    "2026-12-23": 22,
+    "2026-12-24": 22
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -3855,10 +4013,11 @@ window.DATA={
    "p": "2026-12-22",
    "h": {
     "2026-12-22": 751,
-    "2026-12-23": 752
+    "2026-12-23": 752,
+    "2026-12-24": 752
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "cv32e40p_v1.8.3",
     "2024-07-11"
@@ -3879,10 +4038,11 @@ window.DATA={
    "p": "2026-10-28",
    "h": {
     "2026-12-22": 633,
-    "2026-12-23": 633
+    "2026-12-23": 633,
+    "2026-12-24": 633
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -3900,10 +4060,11 @@ window.DATA={
    "p": "2026-10-01",
    "h": {
     "2026-12-22": 489,
-    "2026-12-23": 489
+    "2026-12-23": 489,
+    "2026-12-24": 489
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v0.1.1",
     "2018-11-03"
@@ -3921,13 +4082,14 @@ window.DATA={
    "s": 486,
    "l": "C++",
    "d": "Mixed HDL (SV-2023, VHDL-2019) Pre-processor, Parser, Elaborator, UHDM Compiler. UHDM C++/Python APIs. Compiles on Linux gcc, Windows msys2-gcc & msvc, OsX",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 486,
-    "2026-12-23": 486
+    "2026-12-23": 486,
+    "2026-12-24": 486
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v2.3",
     "2026-12-16"
@@ -3948,10 +4110,11 @@ window.DATA={
    "p": "2026-12-10",
    "h": {
     "2026-12-22": 342,
-    "2026-12-23": 342
+    "2026-12-23": 342,
+    "2026-12-24": 342
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -3969,10 +4132,11 @@ window.DATA={
    "p": "2026-12-23",
    "h": {
     "2026-12-22": 127,
-    "2026-12-23": 127
+    "2026-12-23": 127,
+    "2026-12-24": 127
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v5.7.3",
     "2026-12-13"
@@ -3993,10 +4157,11 @@ window.DATA={
    "p": "2026-12-21",
    "h": {
     "2026-12-22": 57,
-    "2026-12-23": 57
+    "2026-12-23": 57,
+    "2026-12-24": 57
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "2024.10",
     "2024-10-04"
@@ -4014,16 +4179,17 @@ window.DATA={
    "archived": false,
    "n": "lcapossio/hdldiagZero",
    "g": "AI for Chip",
-   "s": 38,
+   "s": 39,
    "l": "Python",
    "d": "An agent skill that turns an HDL / RTL / SoC architecture description into a clean SVG block diagram",
    "p": "2026-12-18",
    "h": {
     "2026-12-22": 38,
-    "2026-12-23": 38
+    "2026-12-23": 38,
+    "2026-12-24": 39
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -4044,10 +4210,11 @@ window.DATA={
    "p": "2026-11-06",
    "h": {
     "2026-12-22": 45,
-    "2026-12-23": 45
+    "2026-12-23": 45,
+    "2026-12-24": 45
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -4069,10 +4236,11 @@ window.DATA={
    "p": "2026-09-25",
    "h": {
     "2026-12-22": 10,
-    "2026-12-23": 10
+    "2026-12-23": 10,
+    "2026-12-24": 10
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -4093,10 +4261,11 @@ window.DATA={
    "p": "2026-10-02",
    "h": {
     "2026-12-22": 8,
-    "2026-12-23": 8
+    "2026-12-23": 8,
+    "2026-12-24": 8
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
   },
   {
@@ -4117,10 +4286,11 @@ window.DATA={
    "p": "2026-09-07",
    "h": {
     "2026-12-22": 5,
-    "2026-12-23": 5
+    "2026-12-23": 5,
+    "2026-12-24": 5
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": [
     "v1.0.0",
     "2026-08-02"
@@ -4144,11 +4314,237 @@ window.DATA={
    "p": "2026-11-11",
    "h": {
     "2026-12-22": 1,
-    "2026-12-23": 1
+    "2026-12-23": 1,
+    "2026-12-24": 1
    },
    "featured": false,
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "v": null
+  },
+  {
+   "cats": [
+    "综合"
+   ],
+   "tags": [],
+   "created": "2026-12-23",
+   "archived": false,
+   "n": "southforemancrack/Lossless-Scaling-Desktop",
+   "g": "综合",
+   "s": 728,
+   "l": "HTML",
+   "d": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+   "p": "2026-12-23",
+   "h": {
+    "2026-12-24": 728
+   },
+   "featured": false,
+   "seen": "2026-12-24",
+   "v": null
+  },
+  {
+   "cats": [
+    "综合"
+   ],
+   "tags": [],
+   "created": "2026-12-23",
+   "archived": false,
+   "n": "houlong-xiong/Harmonic-Reasoning",
+   "g": "综合",
+   "s": 547,
+   "l": "Python",
+   "d": "Think and act simultaneously — asynchronous continuous-time rolling denoising for reactive VLA policies.",
+   "p": "2026-12-23",
+   "h": {
+    "2026-12-24": 547
+   },
+   "featured": false,
+   "seen": "2026-12-24",
+   "v": null
+  },
+  {
+   "cats": [
+    "综合"
+   ],
+   "tags": [],
+   "created": "2026-12-23",
+   "archived": false,
+   "n": "owencherry/CVE-2026-142748-Defender",
+   "g": "综合",
+   "s": 338,
+   "l": "—",
+   "d": "Active threat detection, virtual patching, and automated defense toolkit for NemesIIS (CVE-2026-142748 / CVE-2026-105519) in Microsoft IIS &  ASP.NET environments.",
+   "p": "2026-12-23",
+   "h": {
+    "2026-12-24": 338
+   },
+   "featured": false,
+   "seen": "2026-12-24",
+   "v": [
+    "v1.0.0",
+    "2026-12-23"
+   ]
+  },
+  {
+   "cats": [
+    "综合"
+   ],
+   "tags": [],
+   "created": "2026-12-23",
+   "archived": false,
+   "n": "owencherry/ASPNET-CVE-2026-142748-Hardening",
+   "g": "综合",
+   "s": 334,
+   "l": "—",
+   "d": "Automated hardening, machineKey rotation, and compromise assessment toolkit for  ASP.NET & Microsoft IIS against NemesIIS (CVE-2026-142748 / CVE-2026-105519).",
+   "p": "2026-12-23",
+   "h": {
+    "2026-12-24": 334
+   },
+   "featured": false,
+   "seen": "2026-12-24",
+   "v": [
+    "v1.0.0",
+    "2026-12-23"
+   ]
+  },
+  {
+   "cats": [
+    "综合"
+   ],
+   "tags": [],
+   "created": "2026-12-23",
+   "archived": false,
+   "n": "owencherry/NemesIIS-Shield",
+   "g": "综合",
+   "s": 253,
+   "l": "—",
+   "d": "Enterprise-grade audit, compromise assessment, and automated remediation toolkit for the NemesIIS vulnerability (CVE-2026-142748 & CVE-2026-105519) in Microsoft IIS /ASP.NET",
+   "p": "2026-12-23",
+   "h": {
+    "2026-12-24": 253
+   },
+   "featured": false,
+   "seen": "2026-12-24",
+   "v": [
+    "v1.0.0",
+    "2026-12-23"
+   ]
+  },
+  {
+   "cats": [
+    "综合"
+   ],
+   "tags": [],
+   "created": "2026-10-20",
+   "archived": false,
+   "n": "gfydfhcf/wechat-ilink-muse-bridge",
+   "g": "综合",
+   "s": 999,
+   "l": "Python",
+   "d": "把 Muse（Meta 个人 AI 助理）接进微信：腾讯官方 iLink 协议、长轮询秒级收消息、连发消息合并、主动推送、媒体断点续传",
+   "p": "2026-12-18",
+   "h": {
+    "2026-12-24": 999
+   },
+   "featured": false,
+   "seen": "2026-12-24",
+   "v": [
+    "v1.3.3",
+    "2026-12-18"
+   ]
+  },
+  {
+   "cats": [
+    "综合"
+   ],
+   "tags": [],
+   "created": "2026-10-11",
+   "archived": false,
+   "n": "Sam-Hui-dot/mcd-budget-meal",
+   "g": "综合",
+   "s": 999,
+   "l": "HTML",
+   "d": "麦麦预算餐：基于麦当劳 MCP 的真实核价、预算比较与餐品替换 Skill",
+   "p": "2026-10-24",
+   "h": {
+    "2026-12-22": 999,
+    "2026-12-23": 999,
+    "2026-12-24": 999
+   },
+   "featured": false,
+   "seen": "2026-12-24",
+   "v": null
+  },
+  {
+   "cats": [
+    "综合"
+   ],
+   "tags": [],
+   "created": "2026-11-29",
+   "archived": false,
+   "n": "JamesDimachkie/make-the-film",
+   "g": "综合",
+   "s": 997,
+   "l": "—",
+   "d": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+   "p": "2026-12-06",
+   "h": {
+    "2026-12-24": 997
+   },
+   "featured": false,
+   "seen": "2026-12-24",
+   "v": [
+    "v1.0.0",
+    "2026-11-30"
+   ]
+  },
+  {
+   "cats": [
+    "综合"
+   ],
+   "tags": [],
+   "created": "2026-10-14",
+   "archived": false,
+   "n": "whyever77/dafeiyu-astrbot",
+   "g": "综合",
+   "s": 997,
+   "l": "Python",
+   "d": "🐋 大肥鱼 · AstrBot QQ 机器人全家桶：会看会听会说话、有记忆、会主动找你的鲸鱼娘（AstrBot + NapCat + DeepSeek +   阿里云百炼）",
+   "p": "2026-11-10",
+   "h": {
+    "2026-12-22": 995,
+    "2026-12-23": 996,
+    "2026-12-24": 997
+   },
+   "featured": false,
+   "seen": "2026-12-24",
+   "v": [
+    "v3.2.0",
+    "2026-11-10"
+   ]
+  },
+  {
+   "cats": [
+    "综合"
+   ],
+   "tags": [],
+   "created": "2026-12-16",
+   "archived": false,
+   "n": "MiG-NJU/MiniSkydive",
+   "g": "综合",
+   "s": 996,
+   "l": "Python",
+   "d": "✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+   "p": "2026-12-24",
+   "h": {
+    "2026-12-24": 996
+   },
+   "featured": false,
+   "seen": "2026-12-24",
+   "v": [
+    "v0.2.0",
+    "2026-12-21"
+   ]
   },
   {
    "cats": [
@@ -4184,7 +4580,8 @@ window.DATA={
    "d": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
    "p": "2026-12-22",
    "h": {
-    "2026-12-23": 199
+    "2026-12-23": 199,
+    "2026-12-24": 199
    },
    "featured": false,
    "seen": "2026-12-23",
@@ -4202,18 +4599,19 @@ window.DATA={
    "archived": false,
    "n": "taylorotwell/tables",
    "g": "综合",
-   "s": 183,
+   "s": 340,
    "l": "Rust",
    "d": "A native, minimal macOS spreadsheet app, inspired by Apple Notes.",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
-    "2026-12-23": 183
+    "2026-12-23": 183,
+    "2026-12-24": 340
    },
    "featured": false,
    "seen": "2026-12-23",
    "v": [
-    "v0.1.3",
-    "2026-12-22"
+    "v0.2.0",
+    "2026-12-24"
    ]
   },
   {
@@ -4248,33 +4646,13 @@ window.DATA={
    "archived": false,
    "n": "YILING0013/character-rig-craft",
    "g": "综合",
-   "s": 162,
+   "s": 245,
    "l": "Python",
    "d": "给 AI 编程助手用的角色绑定、修形与动画技能：728 条经验、自查流程和 Blender 检查脚本",
    "p": "2026-12-22",
    "h": {
-    "2026-12-23": 162
-   },
-   "featured": false,
-   "seen": "2026-12-23",
-   "v": null
-  },
-  {
-   "cats": [
-    "综合"
-   ],
-   "tags": [],
-   "created": "2026-10-11",
-   "archived": false,
-   "n": "Sam-Hui-dot/mcd-budget-meal",
-   "g": "综合",
-   "s": 999,
-   "l": "HTML",
-   "d": "麦麦预算餐：基于麦当劳 MCP 的真实核价、预算比较与餐品替换 Skill",
-   "p": "2026-10-24",
-   "h": {
-    "2026-12-22": 999,
-    "2026-12-23": 999
+    "2026-12-23": 162,
+    "2026-12-24": 245
    },
    "featured": false,
    "seen": "2026-12-23",
@@ -4289,13 +4667,14 @@ window.DATA={
    "archived": false,
    "n": "D3ATHLY/blackbox",
    "g": "综合",
-   "s": 999,
+   "s": 1007,
    "l": "Python",
    "d": "Package installer for PS5",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 994,
-    "2026-12-23": 999
+    "2026-12-23": 999,
+    "2026-12-24": 1007
    },
    "featured": false,
    "seen": "2026-12-23",
@@ -4313,42 +4692,19 @@ window.DATA={
    "archived": false,
    "n": "Simon3Sarkis/super-odyssey-pc-recomp",
    "g": "综合",
-   "s": 997,
+   "s": 1007,
    "l": "C",
    "d": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
-   "p": "2026-12-22",
+   "p": "2026-12-23",
    "h": {
-    "2026-12-23": 997
+    "2026-12-23": 997,
+    "2026-12-24": 1007
    },
    "featured": false,
    "seen": "2026-12-23",
    "v": [
-    "v1.5.2",
-    "2026-12-22"
-   ]
-  },
-  {
-   "cats": [
-    "综合"
-   ],
-   "tags": [],
-   "created": "2026-10-14",
-   "archived": false,
-   "n": "whyever77/dafeiyu-astrbot",
-   "g": "综合",
-   "s": 996,
-   "l": "Python",
-   "d": "🐋 大肥鱼 · AstrBot QQ 机器人全家桶：会看会听会说话、有记忆、会主动找你的鲸鱼娘（AstrBot + NapCat + DeepSeek +   阿里云百炼）",
-   "p": "2026-11-10",
-   "h": {
-    "2026-12-22": 995,
-    "2026-12-23": 996
-   },
-   "featured": false,
-   "seen": "2026-12-23",
-   "v": [
-    "v3.2.0",
-    "2026-11-10"
+    "v1.6.0",
+    "2026-12-23"
    ]
   },
   {
@@ -4360,12 +4716,13 @@ window.DATA={
    "archived": false,
    "n": "Kohei-Wada/houritsu",
    "g": "综合",
-   "s": 994,
+   "s": 995,
    "l": "Markdown",
    "d": "Japanese laws as git history, one commit per amendment (generated from the e-Gov law API)",
-   "p": "2026-12-22",
+   "p": "2026-12-23",
    "h": {
-    "2026-12-23": 994
+    "2026-12-23": 994,
+    "2026-12-24": 995
    },
    "featured": false,
    "seen": "2026-12-23",
@@ -4389,7 +4746,8 @@ window.DATA={
    "p": "2026-12-15",
    "h": {
     "2026-12-22": 9504,
-    "2026-12-23": 9503
+    "2026-12-23": 9503,
+    "2026-12-24": 9503
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -4407,13 +4765,14 @@ window.DATA={
    "archived": false,
    "n": "whstudio123/ChipCell",
    "g": "综合",
-   "s": 978,
+   "s": 1095,
    "l": "C",
    "d": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
    "p": "2026-12-22",
    "h": {
     "2026-12-22": 730,
-    "2026-12-23": 978
+    "2026-12-23": 978,
+    "2026-12-24": 1095
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -4428,13 +4787,14 @@ window.DATA={
    "archived": false,
    "n": "21ar/open-ui",
    "g": "综合",
-   "s": 2864,
+   "s": 3770,
    "l": "Python",
    "d": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-   "p": "2026-12-23",
+   "p": "2026-12-24",
    "h": {
     "2026-12-22": 566,
-    "2026-12-23": 2864
+    "2026-12-23": 2864,
+    "2026-12-24": 3770
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -4449,13 +4809,14 @@ window.DATA={
    "archived": false,
    "n": "Destroyerterbarn/PClabs",
    "g": "综合",
-   "s": 272,
+   "s": 168,
    "l": "Perl",
    "d": "",
-   "p": "2026-12-22",
+   "p": "2026-12-23",
    "h": {
     "2026-12-22": 261,
-    "2026-12-23": 272
+    "2026-12-23": 272,
+    "2026-12-24": 168
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -4473,13 +4834,14 @@ window.DATA={
    "archived": false,
    "n": "ktiays/UiUi",
    "g": "综合",
-   "s": 401,
+   "s": 444,
    "l": "C++",
    "d": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web",
-   "p": "2026-12-22",
+   "p": "2026-12-23",
    "h": {
     "2026-12-22": 232,
-    "2026-12-23": 401
+    "2026-12-23": 401,
+    "2026-12-24": 444
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -4494,13 +4856,14 @@ window.DATA={
    "archived": false,
    "n": "DominikScholz/walzer",
    "g": "综合",
-   "s": 1006,
+   "s": 1009,
    "l": "TypeScript",
    "d": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
    "p": "2026-12-11",
    "h": {
     "2026-12-22": 998,
-    "2026-12-23": 1006
+    "2026-12-23": 1006,
+    "2026-12-24": 1009
    },
    "featured": false,
    "seen": "2026-12-22",
@@ -4515,13 +4878,14 @@ window.DATA={
    "archived": false,
    "n": "datadog-labs/ephyra",
    "g": "综合",
-   "s": 1003,
+   "s": 1011,
    "l": "Rust",
    "d": "A property-based testing library for the LLM era",
    "p": "2026-12-17",
    "h": {
     "2026-12-22": 997,
-    "2026-12-23": 1003
+    "2026-12-23": 1003,
+    "2026-12-24": 1011
    },
    "featured": false,
    "seen": "2026-12-22",
